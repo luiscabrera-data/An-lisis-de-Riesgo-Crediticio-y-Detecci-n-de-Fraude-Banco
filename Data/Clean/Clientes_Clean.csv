@@ -1,0 +1,501 @@
+dni;nombre;apellido_paterno;apellido_materno;fecha_nacimiento;genero;fecha_alta;distrito;departamento;email;telefono;ocupacion;segmento;ingreso_mensual;estado_cliente
+91638339;Lucia;Rivera;Rojas;1980-11-15;M;2024-06-01;Barranco;Lima;lucia.rivera848@gmail.com;971056764;Dependiente;Preferente;11348.73;ACTIVO
+38231618;Jose;Ortiz;Rivera;1988-11-10;F;2024-06-01;La Molina;Lima;jose.ortiz286@gmail.com;943940337;Ama de casa;Preferente;4962.74;ACTIVO
+50684376;Juan;Rivera;Vargas;1999-08-07;M;2024-05-23;Surco;Lima;juan.rivera684@gmail.com;953656054;Estudiante;Banca Privada;17882.74;ACTIVO
+49622861;Carlos;Perez;Sanchez;1987-02-05;M;2024-05-23;Barranco;Lima;carlos.perez288@gmail.com;983024777;Ama de casa;Preferente;5605.82;ACTIVO
+62671723;Ricardo;Moreno;Ramirez;1962-03-28;F;2024-05-10;Chorrillos;Lima;ricardo.moreno828@gmail.com;936669169;;Preferente;7029.61;ACTIVO
+53603782;Daniela;Mendoza;Rivera;;M;2024-05-02;Los Olivos;Lima;daniela.mendoza620@gmail.com;959180075;Independiente;Preferente;7994.13;ACTIVO
+20444817;Luis;Sanchez;Ruiz;;M;2024-04-29;Independencia;Lima;luis.sanchez927@gmail.com;982870298;Ama de casa;Banca Privada;14424.27;ACTIVO
+34149976;Alejandra;Flores;Mendoza;1963-03-20;M;2024-04-09;San Isidro;Lima;alejandra.flores385@gmail.com;913482249;Estudiante;Pyme;10204.29;ACTIVO
+28504593;Claudia;Reyes;Vargas;1964-11-16;F;2024-03-21;San Borja;Lima;claudia.reyes386@gmail.com;939779333;Estudiante;Universitario;17359.0;ACTIVO
+20619402;Hugo;Rivera;Gomez;1952-12-05;F;2024-03-05;Independencia;Lima;hugo.rivera708@gmail.com;990062029;Profesional;Pyme;15440.99;ACTIVO
+92633793;Martin;Torres;Vargas;1980-02-14;M;2024-02-28;Los Olivos;Lima;martin.torres506@gmail.com;945161103;Jubilado;Preferente;9583.22;ACTIVO
+13943282;Carmen;Flores;Chavez;1960-06-27;F;2024-02-13;Independencia;Lima;carmen.flores446@gmail.com;946778086;Jubilado;Universitario;4493.86;ACTIVO
+27140524;Sofia;Alvarez;Diaz;;F;2024-01-26;Chiclayo;Lambayeque;sofia.alvarez276@gmail.com;982878720;Estudiante;Universitario;19373.74;ACTIVO
+36408663;Patricia;Reyes;Sanchez;1953-05-08;F;2024-01-20;Barranco;Lima;patricia.reyes944@gmail.com;962833805;Profesional;Preferente;23128.13;INACTIVO
+DNI-72769382;Eduardo;Alvarez;Gutierrez;2000-07-08;M;2024-01-13;La Molina;Lima;eduardo.alvarez525@gmail.com;996992296;Funcionario publico;Preferente;880.29;BLOQUEADO
+36775209;Andres;Torres;Garcia;1985-04-04;M;2024-01-06;Arequipa;Arequipa;andres.torres390@gmail.com;942775943;Profesional;Universitario;11377.17;ACTIVO
+46154344;Natalia;Herrera;Sanchez;1957-12-18;F;2023-11-14;Miraflores;Lima;natalia.herrera753@gmail.com;961800604;Funcionario publico;Universitario;11004.85;INACTIVO
+45469058;Juan;Gomez;Herrera;1986-03-25;M;2023-11-05;Trujillo;La Libertad;juan.gomez782@gmail.com;947390505;Independiente;Banca Privada;14581.69;ACTIVO
+81424721;Rosa;Castillo;Diaz;1980-02-11;M;2023-11-04;La Molina;Lima;rosa.castillo852@gmail.com;957603818;Funcionario publico;Retail;21284.59;INACTIVO
+DNI-84865142;Alã©Jããndrãã;Rodriguez;Mendoza;1982-02-05;F;2023-11-02;Piura;Piura;alejandra.rodriguez633@gmail.com;916258595;Dependiente;Pyme;2813.73;ACTIVO
+78168135;Sergio;Morales;Sanchez;1975-10-30;M;2023-11-01;San Borja;Lima;sergio.morales127@gmail.com;940530103;;Preferente;19590.19;BLOQUEADO
+38351543;Juan;Moreno;Alvarez;1958-11-08;F;2023-10-16;San Borja;Lima;juan.moreno303@gmail.com;971787764;Estudiante;Pyme;17512.53;ACTIVO
+58737186;Luis;Ramos;Garcia;1997-06-17;F;2023-09-26;Chorrillos;Lima;luis.ramos336@gmail.com;918252917;Independiente;Preferente;7762.9;ACTIVO
+53036865;Diego;Ortiz;Lopez;1968-05-30;M;2023-09-14;San Borja;Lima;diego.ortiz621@gmail.com;967688208;Funcionario publico;Retail;3099.14;INACTIVO
+16120368;Eduardo;Sanchez;Martinez;1999-03-27;F;2023-09-12;Surco;Lima;eduardo.sanchez380@gmail.com;;Funcionario publico;Universitario;7016.68;BLOQUEADO
+19449118;Jose;Ramirez;Ruiz;1963-06-24;M;2023-09-08;Los Olivos;Lima;jose.ramirez645@gmail.com;913196949;Independiente;Preferente;7721.04;INACTIVO
+24367728;Marta;Rodriguez;Garcia;1956-10-01;F;2023-08-29;Surco;Lima;marta.rodriguez187@gmail.com;940023923;Dependiente;Universitario;22993.73;ACTIVO
+25322869;Hugo;Alvarez;Perez;;M;2023-08-13;Villa El Salvador;Lima;hugo.alvarez579@gmail.com;962637401;Empresario;Preferente;14581.64;ACTIVO
+10372733;Victor;Reyes;Sanchez;1993-11-01;M;2023-08-13;Independencia;Lima;victor.reyes20@gmail.com;928443660;Profesional;Retail;16424.47;ACTIVO
+84360301;Eduardo;Perez;Gonzalez;1972-01-02;F;2023-08-01;Los Olivos;Lima;eduardo.perez558@gmail.com;935006397;Profesional;Banca Privada;4054.8;ACTIVO
+27436968;Carmen;Reyes;Garcia;1999-06-09;M;2023-06-21;Callao;Callao;carmen.reyes198@gmail.com;933343726;Independiente;Retail;;ACTIVO
+94905943;Roberto;Gonzalez;Gonzalez;1997-02-06;F;2023-06-09;Trujillo;La Libertad;roberto.gonzalez239@gmail.com;979898557;Jubilado;Preferente;8268.04;INACTIVO
+42092271;Eduardo;Flores;Rivera;1977-11-26;F;2023-05-25;Chiclayo;Lambayeque;eduardo.flores236@gmail.com;940294966;Jubilado;Pyme;19892.38;ACTIVO
+DNI-16847135;Patricia;Rojas;Gutierrez;1954-12-29;M;2023-05-24;Los Olivos;Lima;patricia.rojas672@gmail.com;960886190;Estudiante;Universitario;23813.26;INACTIVO
+14797084;Miguel;Reyes;Gutierrez;;M;2023-05-21;Callao;Callao;miguel.reyes587@gmail.com;982646710;Jubilado;Pyme;22392.37;ACTIVO
+55005033;Paola;Herrera;Mendoza;1991-07-26;M;2023-05-16;San Borja;Lima;paola.herrera937@gmail.com;937661744;Jubilado;Preferente;19685.99;ACTIVO
+32725893;Carlos;Castillo;Gonzalez;1959-04-12;M;2023-04-13;Chorrillos;Lima;carlos.castillo943@gmail.com;947704453;Empresario;Pyme;21477.52;ACTIVO
+14868082;Marta;Castillo;Reyes;2002-06-02;M;2023-04-08;San Isidro;Lima;marta.castillo227@gmail.com;924521478;Estudiante;Pyme;8395.76;INACTIVO
+48900896;Elena;Rojas;Ruiz;1960-08-09;F;2023-04-03;Arequipa;Arequipa;elena.rojas803@gmail.com;974726461;Estudiante;Pyme;2474.77;ACTIVO
+70790970;Jorge;Morales;Ramirez;1953-10-19;F;2023-02-04;San Miguel;Lima;jorge.morales885@gmail.com;945403638;Empresario;Banca Privada;20521.32;ACTIVO
+36881744;Maria;Martinez;Jimenez;1956-10-12;F;2023-01-08;San Miguel;Lima;maria.martinez571@gmail.com;994073939;Dependiente;Retail;10885.91;ACTIVO
+97247910;Victor;Rojas;Lopez;1998-08-04;F;2023-01-03;Lince;Lima;victor.rojas453@gmail.com;986280436;;Universitario;1879.64;ACTIVO
+85242372;Natalia;Moreno;Morales;1983-01-24;M;2023-01-02;Independencia;Lima;natalia.moreno165@gmail.com;935632477;Jubilado;Universitario;8565.02;ACTIVO
+38770537;Roberto;Rivera;Castillo;1997-05-05;M;2022-12-26;Surco;Lima;roberto.rivera372@gmail.com;915363330;Dependiente;Universitario;8728.84;ACTIVO
+59037674;Claudia;Castillo;Jimenez;1973-11-18;F;2022-12-22;La Molina;Lima;claudia.castillo441@gmail.com;996825639;Funcionario publico;Pyme;22202.75;ACTIVO
+45630127;Fernando;Perez;Ramos;1991-10-06;F;2022-12-20;Surco;Lima;fernando.perez992@gmail.com;957012769;Funcionario publico;Pyme;16916.59;ACTIVO
+73951336;Daniela;Rodriguez;Gomez;1979-10-20;F;2022-12-12;San Isidro;Lima;daniela.rodriguez795@gmail.com;970045550;Profesional;Universitario;18667.6;ACTIVO
+62976894;Miguel;Moreno;Diaz;1974-03-11;M;2022-12-04;Chiclayo;Lambayeque;;982343492;Dependiente;Universitario;8217.45;BLOQUEADO
+72033680;Diego;Rodriguez;Ortiz;1965-06-15;F;2022-10-31;La Molina;Lima;diego.rodriguez42@gmail.com;995475579;Estudiante;Banca Privada;5950.75;ACTIVO
+76624831;Victor;Martinez;Ramos;2000-12-04;M;2022-10-29;Surco;Lima;victor.martinez776@gmail.com;;Independiente;Universitario;16528.27;ACTIVO
+95062793;Andres;Rivera;Rodriguez;1974-02-26;M;2022-10-28;Lince;Lima;andres.rivera90@gmail.com;976923122;Jubilado;Pyme;1620.56;ACTIVO
+32771877;Miguel;Gonzalez;Ramos;1976-09-10;M;2022-10-06;Chorrillos;Lima;miguel.gonzalez541@gmail.com;970069461;Dependiente;Preferente;5758.2;ACTIVO
+18725838;Jose;Herrera;Rivera;1953-11-26;F;2022-09-15;Chorrillos;Lima;jose.herrera422@gmail.com;913388417;Estudiante;Preferente;19897.78;ACTIVO
+43072950;Sergio;Castillo;Morales;1977-06-22;M;2022-08-30;Miraflores;Lima;sergio.castillo397@gmail.com;969051914;Independiente;Retail;17806.07;ACTIVO
+58663029;Claudia;Silva;Perez;1964-05-22;F;2022-08-29;Independencia;Lima;claudia.silva811@gmail.com;998887026;Empresario;Universitario;18052.79;ACTIVO
+38972246;Patricia;Flores;Gomez;1960-09-27;F;2022-08-23;Chorrillos;Lima;patricia.flores593@gmail.com;998351012;Empresario;Preferente;21562.31;ACTIVO
+94337256;Sergio;Gomez;Flores;1999-03-21;M;2022-08-21;Magdalena;Lima;sergio.gomez310@gmail.com;915008872;Estudiante;Universitario;13669.94;ACTIVO
+72519035;Ricardo;Cruz;Rodriguez;;M;2022-08-19;Trujillo;La Libertad;ricardo.cruz493@gmail.com;914603307;Profesional;Pyme;11060.59;ACTIVO
+32885141;Jose;Morales;Gonzalez;;M;2022-08-08;Cusco;Cusco;jose.morales420@gmail.com;924912050;Independiente;Universitario;15647.92;ACTIVO
+84396536;Jorge;Mendoza;Herrera;1963-01-24;F;2022-08-06;Miraflores;Lima;jorge.mendoza304@gmail.com;934901299;Profesional;Universitario;18043.98;ACTIVO
+61211200;Claudia;Castillo;Castillo;1961-12-21;M;2022-07-27;Callao;Callao;claudia.castillo561@gmail.com;956519902;Dependiente;Banca Privada;20275.38;ACTIVO
+43337291;Roberto;Cruz;Ruiz;1957-07-12;F;2022-07-23;La Molina;Lima;roberto.cruz325@gmail.com;975716325;Dependiente;Preferente;16217.68;ACTIVO
+56859339;Fernando;Gomez;Diaz;1988-02-06;F;2022-07-07;Piura;Piura;fernando.gomez641@gmail.com;924473322;Funcionario publico;Universitario;3955.3;ACTIVO
+65755500;Silvia;Ortiz;Silva;1963-05-18;M;2022-07-02;Miraflores;Lima;silvia.ortiz494@gmail.com;925662490;Funcionario publico;Pyme;12612.76;ACTIVO
+12765459;Lucia;Castillo;Sanchez;1962-05-30;M;2022-06-03;Piura;Piura;lucia.castillo602@gmail.com;934077214;Jubilado;Preferente;4692.79;INACTIVO
+55825116;Carmen;Castillo;Rojas;1957-05-27;M;2022-05-12;Arequipa;Arequipa;carmen.castillo812@gmail.com;960165908;Dependiente;Banca Privada;10935.67;ACTIVO
+40816458;Luis;Vargas;Alvarez;1984-11-07;F;2022-04-24;Ate;Lima;luis.vargas599@gmail.com;967303438;Estudiante;Universitario;15367.74;INACTIVO
+36080360;Natalia;Herrera;Rivera;1964-10-10;M;2022-04-15;Surco;Lima;natalia.herrera462@gmail.com;931388969;Funcionario publico;Universitario;7773.83;ACTIVO
+76105354;Rosa;Reyes;Rodriguez;1958-07-06;M;2022-03-27;Los Olivos;Lima;rosa.reyes302@gmail.com;923110163;Ama de casa;Banca Privada;18070.46;BLOQUEADO
+69756922;Elena;Silva;Perez;1964-12-06;M;2022-03-23;Los Olivos;Lima;elena.silva109@gmail.com;945393038;Independiente;Banca Privada;4410.27;ACTIVO
+89469363;Sofia;Gomez;Morales;1977-02-19;M;2022-02-07;Chiclayo;Lambayeque;sofia.gomez763@gmail.com;934465392;Jubilado;Universitario;;ACTIVO
+44602134;Andres;Ramirez;Reyes;1953-04-20;M;2022-01-17;San Isidro;Lima;andres.ramirez702@gmail.com;946311446;Independiente;Universitario;16749.04;ACTIVO
+47663323;Fernando;Gonzalez;Morales;;F;2021-12-24;Ate;Lima;fernando.gonzalez792@gmail.com;998495761;Jubilado;Retail;20718.18;ACTIVO
+58894009;Victor;Reyes;Rodriguez;1999-08-02;M;2021-12-12;Trujillo;La Libertad;victor.reyes36@gmail.com;998219531;Estudiante;Preferente;21638.6;ACTIVO
+33021656;Eduardo;Ruiz;Gutierrez;;M;2021-11-23;Los Olivos;Lima;eduardo.ruiz921@gmail.com;969267040;Empresario;Universitario;6175.02;ACTIVO
+51285578;Claudia;Ruiz;Lopez;1996-07-01;F;2021-11-10;Piura;Piura;claudia.ruiz668@gmail.com;933413418;Jubilado;Pyme;9243.59;ACTIVO
+57052562;Eduardo;Ruiz;Ramos;1966-05-26;M;2021-10-31;San Borja;Lima;eduardo.ruiz802@gmail.com;920285227;Estudiante;Retail;15302.69;ACTIVO
+41506270;Patricia;Gutierrez;Ramirez;;F;2021-10-05;Independencia;Lima;patricia.gutierrez579@gmail.com;954854097;Independiente;Universitario;6647.25;ACTIVO
+65264089;Natalia;Sanchez;Flores;;F;2021-10-03;Magdalena;Lima;natalia.sanchez733@gmail.com;988485219;Ama de casa;Universitario;22982.01;ACTIVO
+24378227;Jose;Perez;Rojas;1993-01-22;F;2021-09-28;Barranco;Lima;jose.perez12@gmail.com;962929789;Profesional;Banca Privada;955.39;ACTIVO
+DNI-45450382;Juan;Rojas;Garcia;;F;2021-09-25;Barranco;Lima;juan.rojas903@gmail.com;948725264;Jubilado;Preferente;16692.5;ACTIVO
+46061982;Maria;Chavez;Garcia;2000-09-05;M;2021-09-23;La Molina;Lima;maria.chavez964@gmail.com;995708144;Estudiante;Universitario;19112.76;ACTIVO
+71605866;Pedro;Silva;Flores;1968-08-21;M;2021-09-08;Barranco;Lima;pedro.silva883@gmail.com;972204166;Independiente;Retail;23021.6;ACTIVO
+DNI-40953435;Andres;Gutierrez;Sanchez;1960-02-13;M;2021-09-06;Ate;Lima;andres.gutierrez87@gmail.com;952400719;Estudiante;Pyme;4968.03;ACTIVO
+56611412;Jorge;Gonzalez;Vargas;1976-11-07;M;2021-09-03;Miraflores;Lima;jorge.gonzalez495@gmail.com;993280509;Empresario;Preferente;24070.48;INACTIVO
+52008674;Luciãã;Flores;Ortiz;1990-12-30;M;2021-08-28;Magdalena;Lima;lucia.flores218@gmail.com;963500597;Jubilado;Banca Privada;21523.96;ACTIVO
+56211266;Juan;Lopez;Martinez;1968-01-31;M;2021-07-31;La Molina;Lima;juan.lopez51@gmail.com;919608522;Jubilado;Preferente;3166.81;ACTIVO
+42832520;Elena;Martinez;Rodriguez;1985-08-08;M;2021-07-22;Trujillo;La Libertad;elena.martinez222@gmail.com;993465603;Estudiante;Banca Privada;8812.12;ACTIVO
+25045040;Luis;Silva;Vargas;1953-11-28;F;2021-07-02;San Isidro;Lima;luis.silva833@gmail.com;926396584;Jubilado;Preferente;8077.03;ACTIVO
+98789302;Luis;Flores;Cruz;1980-09-03;M;2021-06-12;La Molina;Lima;luis.flores422@gmail.com;979206253;Estudiante;Pyme;11162.79;ACTIVO
+36042718;Isabel;Reyes;Moreno;1950-01-10;M;2021-06-12;Independencia;Lima;isabel.reyes951@gmail.com;922677534;Empresario;Banca Privada;1041.64;ACTIVO
+82550427;Jorge;Flores;Diaz;1970-01-10;F;2021-06-03;Chiclayo;Lambayeque;jorge.flores624@gmail.com;916810485;Jubilado;Banca Privada;19016.38;ACTIVO
+79612953;Victor;Ruiz;Alvarez;1996-09-12;F;2021-04-18;Miraflores;Lima;victor.ruiz540@gmail.com;943656057;Profesional;Banca Privada;4620.99;ACTIVO
+49562085;Victor;Gutierrez;Morales;1993-09-27;M;2021-04-12;San Borja;Lima;victor.gutierrez196@gmail.com;947599037;Independiente;Universitario;10870.37;ACTIVO
+45231923;Hugo;Moreno;Castillo;1967-07-07;M;2021-04-04;Miraflores;Lima;hugo.moreno46@gmail.com;999866985;Empresario;Retail;2809.32;INACTIVO
+59823990;Fernando;Ruiz;Alvarez;;M;2021-04-03;Trujillo;La Libertad;fernando.ruiz485@gmail.com;959042433;Dependiente;Pyme;19043.1;ACTIVO
+87229223;Sã©Rgio;Gonzalez;Perez;1965-08-30;F;2021-02-17;Piura;Piura;sergio.gonzalez722@gmail.com;;Profesional;Banca Privada;6896.2;ACTIVO
+16768785;Fernando;Cruz;Gomez;;F;2021-01-15;San Borja;Lima;fernando.cruz252@gmail.com;917242272;Profesional;Pyme;17967.73;INACTIVO
+90467135;Ana;Cruz;Perez;1967-07-31;M;2021-01-07;Trujillo;La Libertad;ana.cruz706@gmail.com;951739698;Ama de casa;Pyme;23145.09;ACTIVO
+35093651;Eduardo;Alvarez;Moreno;1977-12-03;M;2020-12-24;Ate;Lima;eduardo.alvarez364@gmail.com;965463776;Funcionario publico;Retail;14624.48;ACTIVO
+91232840;Andres;Castillo;Silva;1981-08-07;F;2020-12-15;Callao;Callao;andres.castillo410@gmail.com;987444497;Jubilado;Pyme;11135.16;ACTIVO
+53459476;Oscar;Gonzalez;Gomez;1952-07-28;F;2020-11-19;Lince;Lima;oscar.gonzalez126@gmail.com;977755403;Estudiante;Pyme;2986.33;ACTIVO
+62949968;Anãã;Sanchez;Ramirez;1988-04-25;F;2020-10-30;Villa El Salvador;Lima;ana.sanchez712@gmail.com;926742473;Empresario;Preferente;17082.66;ACTIVO
+24583862;Carmen;Lopez;Garcia;1983-10-14;F;2020-10-18;San Miguel;Lima;carmen.lopez964@gmail.com;970750846;Empresario;Banca Privada;2157.18;INACTIVO
+94666468;Silvia;Ramos;Silva;1998-09-23;F;2020-10-15;San Miguel;Lima;silvia.ramos783@gmail.com;982464600;Independiente;Pyme;5854.78;INACTIVO
+74101433;Miguel;Rojas;Garcia;1950-12-05;F;2020-10-08;Arequipa;Arequipa;miguel.rojas534@gmail.com;979214123;Independiente;Retail;1806.43;ACTIVO
+86468264;Rosa;Gomez;Chavez;1977-04-09;F;2020-10-01;San Isidro;Lima;rosa.gomez892@gmail.com;980848421;Jubilado;Universitario;5482.79;ACTIVO
+72826325;Jose;Silva;Rivera;1963-07-17;M;2020-09-13;San Isidro;Lima;jose.silva563@gmail.com;992576789;Independiente;Pyme;20779.9;ACTIVO
+37089905;Roberto;Lopez;Rojas;1967-08-09;M;2020-09-08;Lince;Lima;roberto.lopez406@gmail.com;910069289;;Preferente;18113.78;ACTIVO
+53228887;Gabriela;Gomez;Torres;1964-06-17;F;2020-09-08;San Borja;Lima;gabriela.gomez116@gmail.com;942336019;Funcionario publico;Banca Privada;4713.66;ACTIVO
+19741448;Roberto;Jimenez;Morales;1970-03-07;F;2020-08-03;Los Olivos;Lima;roberto.jimenez737@gmail.com;949731215;Funcionario publico;Preferente;15175.78;ACTIVO
+65330430;Jose;Cruz;Vargas;;M;2020-08-03;Miraflores;Lima;jose.cruz881@gmail.com;952295600;Profesional;Banca Privada;3725.44;ACTIVO
+24577312;Sergio;Gonzalez;Rojas;1993-12-17;M;2020-07-25;Callao;Callao;sergio.gonzalez37@gmail.com;935137425;Ama de casa;Preferente;12755.6;INACTIVO
+40486850;Natalia;Reyes;Jimenez;1964-05-27;F;2020-06-27;La Molina;Lima;natalia.reyes805@gmail.com;997916701;Ama de casa;Pyme;2085.02;INACTIVO
+69528841;Claudia;Martinez;Moreno;;F;2020-06-12;Villa El Salvador;Lima;claudia.martinez552@gmail.com;961547122;Estudiante;Pyme;2773.76;ACTIVO
+25647988;Jose;Jimenez;Perez;1966-01-11;M;2020-06-01;San Borja;Lima;jose.jimenez391@gmail.com;971393059;Estudiante;Retail;13990.35;INACTIVO
+85458003;Silvia;Vargas;Herrera;1960-09-26;F;2020-05-23;Barranco;Lima;silvia.vargas305@gmail.com;943920790;Empresario;Universitario;2640.1;BLOQUEADO
+66124893;Elena;Gomez;Torres;1974-07-18;F;2020-05-22;Lince;Lima;elena.gomez491@gmail.com;986879583;Jubilado;Universitario;5244.68;ACTIVO
+50092921;Rosa;Torres;Chavez;1987-10-04;M;2020-04-14;Lince;Lima;;941728529;Dependiente;Pyme;3420.97;ACTIVO
+84491296;Carlos;Diaz;Castillo;1995-10-22;M;2020-03-17;San Miguel;Lima;carlos.diaz148@gmail.com;956631395;Ama de casa;Banca Privada;4080.02;ACTIVO
+88411170;Natalia;Rojas;Reyes;1957-07-10;F;2020-03-16;Miraflores;Lima;natalia.rojas707@gmail.com;913324847;Ama de casa;Universitario;6710.95;ACTIVO
+19435595;Andres;Sanchez;Castillo;1981-12-20;F;2020-03-14;Villa El Salvador;Lima;andres.sanchez24@gmail.com;969996537;Independiente;Retail;21574.75;ACTIVO
+92497003;Gabriela;Alvarez;Martinez;1953-01-01;M;2020-03-12;Trujillo;La Libertad;gabriela.alvarez447@gmail.com;;Independiente;Preferente;9159.79;ACTIVO
+30160576;Juan;Perez;Chavez;1970-06-03;F;2020-02-28;Magdalena;Lima;juan.perez300@gmail.com;965142590;Estudiante;Universitario;11430.92;ACTIVO
+20439522;Lucia;Moreno;Jimenez;2001-11-16;F;2020-02-03;Chorrillos;Lima;;942711375;Estudiante;Retail;18352.54;ACTIVO
+77013400;Sofia;Gonzalez;Ramos;1967-04-11;F;2020-02-03;Piura;Piura;sofia.gonzalez792@gmail.com;955550078;Profesional;Banca Privada;13270.97;ACTIVO
+11837723;Silvia;Gomez;Rivera;1969-12-14;M;2020-01-15;San Borja;Lima;silvia.gomez959@gmail.com;985536248;Profesional;Retail;18807.96;ACTIVO
+55279809;Roberto;Reyes;Garcia;1954-04-18;M;2020-01-07;Callao;Callao;roberto.reyes339@gmail.com;986569322;Dependiente;Pyme;17483.58;ACTIVO
+44347323;Pedro;Garcia;Cruz;1977-06-07;F;2019-12-25;Ate;Lima;pedro.garcia230@gmail.com;951440137;Empresario;Pyme;10853.93;ACTIVO
+41892972;Eduardo;Perez;Ruiz;1965-07-03;M;2019-12-19;Miraflores;Lima;eduardo.perez688@gmail.com;975495287;Estudiante;Pyme;17435.29;INACTIVO
+69174503;Luis;Gonzalez;Torres;1980-12-23;F;2019-12-17;San Borja;Lima;;975536535;Profesional;Universitario;15432.35;ACTIVO
+39729522;Jose;Herrera;Ramirez;1997-08-23;M;2019-12-15;Trujillo;La Libertad;jose.herrera975@gmail.com;937632967;Jubilado;Universitario;4670.19;ACTIVO
+54735285;Andres;Vargas;Torres;1987-06-06;F;2019-12-06;Chiclayo;Lambayeque;andres.vargas292@gmail.com;964570023;Dependiente;Banca Privada;;INACTIVO
+82418590;Elena;Alvarez;Herrera;1968-06-08;F;2019-12-04;San Miguel;Lima;elena.alvarez331@gmail.com;944061892;Jubilado;Universitario;4586.67;ACTIVO
+81588636;Gabriela;Morales;Alvarez;1971-06-05;F;2019-11-17;San Miguel;Lima;gabriela.morales503@gmail.com;924157980;Estudiante;Universitario;7685.86;ACTIVO
+61934017;Luis;Jimenez;Alvarez;1982-02-10;F;2019-11-10;Chorrillos;Lima;luis.jimenez720@gmail.com;976540083;Empresario;Preferente;12134.72;ACTIVO
+53440323;Natalia;Garcia;Cruz;1960-08-18;F;2019-11-09;Independencia;Lima;natalia.garcia93@gmail.com;939770353;Dependiente;Preferente;21542.27;ACTIVO
+77780123;Marta;Flores;Reyes;1987-05-30;F;2019-11-04;Chorrillos;Lima;marta.flores219@gmail.com;940046774;Ama de casa;Universitario;17178.51;ACTIVO
+33191475;Isabel;Jimenez;Lopez;;M;2019-10-27;Miraflores;Lima;isabel.jimenez729@gmail.com;940547435;Jubilado;Banca Privada;4312.13;ACTIVO
+62619831;Luis;Flores;Rivera;1951-06-16;F;2019-10-23;Surco;Lima;luis.flores688@gmail.com;947576379;Profesional;Retail;23003.42;ACTIVO
+62575915;Silvia;Ramos;Reyes;1981-01-16;F;2019-10-15;Lince;Lima;silvia.ramos111@gmail.com;922826610;Ama de casa;Universitario;4557.27;ACTIVO
+52226788;Jose;Mendoza;Gomez;1995-05-04;M;2019-10-13;Cusco;Cusco;jose.mendoza641@gmail.com;956870448;Estudiante;Preferente;22270.22;ACTIVO
+86732566;Carmen;Castillo;Ortiz;;M;2019-10-10;Villa El Salvador;Lima;carmen.castillo480@gmail.com;997956519;Funcionario publico;Pyme;14341.38;ACTIVO
+96947051;Roberto;Perez;Moreno;1958-06-06;M;2019-10-02;Piura;Piura;roberto.perez977@gmail.com;934125313;Dependiente;Retail;;ACTIVO
+40329613;Roberto;Martinez;Jimenez;1964-01-03;M;2019-09-12;Los Olivos;Lima;roberto.martinez340@gmail.com;982601362;Estudiante;Banca Privada;4032.53;ACTIVO
+29003144;Oscar;Rojas;Gutierrez;1982-10-22;M;2019-08-11;Barranco;Lima;oscar.rojas762@gmail.com;950262998;Independiente;Banca Privada;17659.43;ACTIVO
+14216633;Paola;Reyes;Vargas;1975-11-19;F;2019-08-01;Callao;Callao;paola.reyes577@gmail.com;;Empresario;Preferente;11857.21;ACTIVO
+66600801;Jose;Alvarez;Jimenez;1998-02-23;M;2019-07-27;Chorrillos;Lima;;997046624;Dependiente;Universitario;5913.34;ACTIVO
+79827060;Andres;Silva;Perez;1986-12-26;M;2019-07-25;Trujillo;La Libertad;andres.silva824@gmail.com;928060826;Funcionario publico;Retail;21670.12;ACTIVO
+33087761;Miguel;Silva;Ramos;1993-11-05;F;2019-07-20;Piura;Piura;miguel.silva363@gmail.com;988882044;Independiente;Banca Privada;14389.27;ACTIVO
+13127789;Miguel;Reyes;Mendoza;;M;2019-07-18;Independencia;Lima;miguel.reyes338@gmail.com;928228930;Empresario;Retail;8297.33;ACTIVO
+38453655;Oscar;Martinez;Jimenez;1979-08-16;F;2019-07-02;Callao;Callao;oscar.martinez66@gmail.com;;Ama de casa;Universitario;8749.63;ACTIVO
+57115243;Pedro;Ramos;Moreno;1989-04-28;M;2019-06-14;San Miguel;Lima;pedro.ramos125@gmail.com;918064489;Estudiante;Retail;23370.07;ACTIVO
+64192143;Roberto;Rivera;Silva;1999-08-29;M;2019-06-05;San Isidro;Lima;roberto.rivera188@gmail.com;980727170;Estudiante;Universitario;17876.6;BLOQUEADO
+12969259;Hugo;Morales;Vargas;1968-05-08;M;2019-06-05;Lince;Lima;hugo.morales550@gmail.com;999877759;Independiente;Universitario;8601.97;BLOQUEADO
+41135868;Maria;Reyes;Martinez;1990-02-11;F;2019-05-26;Miraflores;Lima;maria.reyes584@gmail.com;996514108;Empresario;Pyme;16620.62;ACTIVO
+64573644;Jorge;Ramos;Ortiz;;M;2019-04-19;Lince;Lima;jorge.ramos609@gmail.com;937432555;Independiente;Preferente;20818.92;ACTIVO
+99328478;Carlos;Vargas;Silva;1999-02-13;F;2019-04-18;Lince;Lima;carlos.vargas476@gmail.com;947570971;Profesional;Retail;16530.96;INACTIVO
+29627532;Elena;Martinez;Martinez;1999-08-07;F;2019-04-08;San Miguel;Lima;elena.martinez776@gmail.com;979706172;Jubilado;Universitario;1657.37;ACTIVO
+11956546;Lucia;Mendoza;Morales;1979-12-16;M;2019-03-27;Villa El Salvador;Lima;lucia.mendoza658@gmail.com;;Dependiente;Universitario;6435.34;ACTIVO
+DNI-46200974;Eduardo;Diaz;Torres;1982-02-03;M;2019-02-08;Chorrillos;Lima;isabel.diaz280@gmail.com;955542977;Empresario;Pyme;18971.54;ACTIVO
+14463687;Carlos;Vargas;Diaz;1958-05-17;F;2019-02-01;Chiclayo;Lambayeque;carlos.vargas35@gmail.com;918336102;Empresario;Preferente;7023.1;ACTIVO
+DNI-56186951;Eduardo;Silva;Gutierrez;2001-08-11;M;2019-01-27;Los Olivos;Lima;eduardo.silva932@gmail.com;984692862;Empresario;Pyme;1817.37;ACTIVO
+40091207;Fernando;Reyes;Torres;1973-07-28;F;2019-01-11;Ate;Lima;fernando.reyes910@gmail.com;952375528;Funcionario publico;Universitario;9702.75;ACTIVO
+77248822;Jorge;Perez;Torres;1990-02-20;F;2019-01-11;Callao;Callao;jorge.perez687@gmail.com;950345083;Jubilado;Preferente;18951.88;ACTIVO
+72724736;Eduardo;Rodriguez;Torres;1960-02-22;F;2019-01-09;Barranco;Lima;eduardo.rodriguez212@gmail.com;971614363;Empresario;Retail;10160.98;ACTIVO
+73916554;Miguel;Rodriguez;Silva;1971-01-01;F;2018-12-01;Miraflores;Lima;miguel.rodriguez176@gmail.com;974251174;Profesional;Pyme;14069.58;ACTIVO
+66054273;Elena;Gutierrez;Silva;1991-01-10;M;2018-11-06;Miraflores;Lima;elena.gutierrez239@gmail.com;910931715;Funcionario publico;Retail;11796.26;BLOQUEADO
+33961541;Gabriela;Torres;Ortiz;1978-03-11;F;2018-10-30;Arequipa;Arequipa;gabriela.torres607@gmail.com;926769125;Dependiente;Preferente;16947.94;ACTIVO
+23851927;Fernando;Cruz;Chavez;1982-01-19;M;2018-10-10;Chorrillos;Lima;fernando.cruz558@gmail.com;910804247;Independiente;Pyme;5453.5;ACTIVO
+88652009;Hugo;Moreno;Torres;1986-12-11;F;2018-10-09;Piura;Piura;hugo.moreno85@gmail.com;986888613;Dependiente;Preferente;9729.45;ACTIVO
+89132668;Marta;Mendoza;Torres;;F;2018-10-01;Ate;Lima;marta.mendoza985@gmail.com;;Profesional;Preferente;16900.97;INACTIVO
+80903766;Luis;Rojas;Garcia;1970-08-12;F;2018-09-21;Magdalena;Lima;luis.rojas906@gmail.com;967316974;Profesional;Banca Privada;10708.98;ACTIVO
+46702440;Jorge;Flores;Perez;1971-02-05;F;2018-09-18;Barranco;Lima;jorge.flores673@gmail.com;994596439;Funcionario publico;Preferente;10305.01;ACTIVO
+DNI-39644186;Hugo;Gonzalez;Flores;1962-10-22;F;2018-09-04;Lince;Lima;hugo.gonzalez112@gmail.com;912955371;Estudiante;Retail;13674.61;ACTIVO
+33788422;Victor;Martinez;Flores;1987-07-23;F;2018-08-30;Magdalena;Lima;victor.martinez257@gmail.com;931247560;Independiente;Retail;7309.31;ACTIVO
+58207318;Gabriela;Gutierrez;Reyes;1995-11-30;M;2018-08-15;San Borja;Lima;gabriela.gutierrez677@gmail.com;935831630;Funcionario publico;Retail;21550.06;ACTIVO
+31695577;Patricia;Rodriguez;Torres;2000-11-04;F;2018-08-09;Magdalena;Lima;patricia.rodriguez965@gmail.com;975060161;Empresario;Retail;22155.91;ACTIVO
+80061743;Maria;Ramos;Rojas;1956-12-18;F;2018-08-08;Chorrillos;Lima;maria.ramos924@gmail.com;969265252;Dependiente;Retail;7631.62;ACTIVO
+17660592;Elena;Sanchez;Castillo;1957-07-02;F;2018-07-23;Surco;Lima;elena.sanchez583@gmail.com;967372639;Jubilado;Preferente;17480.71;ACTIVO
+62874852;Maria;Alvarez;Cruz;1958-03-29;M;2018-07-15;Arequipa;Arequipa;maria.alvarez84@gmail.com;949512860;;Retail;19041.6;ACTIVO
+60847045;Juan;Cruz;Moreno;1953-02-02;M;2018-07-01;Independencia;Lima;juan.cruz860@gmail.com;929993230;Empresario;Retail;17870.75;INACTIVO
+96067983;Eduardo;Herrera;Silva;1959-07-21;F;2018-06-27;Magdalena;Lima;eduardo.herrera376@gmail.com;944710020;Independiente;Universitario;9017.13;ACTIVO
+32532921;Carlos;Ortiz;Rivera;1967-08-02;M;2018-06-16;Ate;Lima;carlos.ortiz900@gmail.com;987744120;Funcionario publico;Banca Privada;18591.2;ACTIVO
+88722129;Silviãã;Cruz;Ruiz;1988-11-10;F;2018-06-14;Trujillo;La Libertad;silvia.cruz502@gmail.com;974113824;Estudiante;Pyme;9835.83;ACTIVO
+93509539;Daniela;Jimenez;Ramirez;1956-08-11;F;2018-06-04;Callao;Callao;daniela.jimenez949@gmail.com;949867236;Ama de casa;Universitario;8166.59;ACTIVO
+79172600;Paola;Lopez;Rivera;;F;2018-05-27;Magdalena;Lima;paola.lopez609@gmail.com;999319613;Ama de casa;Universitario;19042.37;ACTIVO
+14561043;Hugo;Morales;Gonzalez;2001-01-06;F;2018-05-09;San Miguel;Lima;hugo.morales33@gmail.com;986446848;Independiente;Retail;6344.35;ACTIVO
+19456792;Carlos;Cruz;Martinez;1957-04-07;F;2018-04-18;Independencia;Lima;carlos.cruz573@gmail.com;996519596;Jubilado;Pyme;14312.04;ACTIVO
+55810956;Daniela;Gonzalez;Reyes;1958-03-01;M;2018-04-16;Chiclayo;Lambayeque;daniela.gonzalez214@gmail.com;923483103;Empresario;Universitario;6429.42;ACTIVO
+39145504;Daniela;Silva;Reyes;1950-12-12;M;2018-04-09;Callao;Callao;daniela.silva109@gmail.com;912532259;Ama de casa;Preferente;20866.23;ACTIVO
+71937334;Gabriela;Ortiz;Morales;1968-09-02;F;2018-03-21;San Isidro;Lima;gabriela.ortiz645@gmail.com;;Jubilado;Retail;14349.6;ACTIVO
+DNI-58146122;Miguel;Garcia;Perez;;F;2018-03-09;Trujillo;La Libertad;miguel.garcia755@gmail.com;954779863;Estudiante;Retail;5584.96;ACTIVO
+61196500;Eduardo;Rivera;Rivera;1991-10-23;F;2018-03-06;Chiclayo;Lambayeque;eduardo.rivera275@gmail.com;977736841;Jubilado;Pyme;16734.22;ACTIVO
+22813047;Natalia;Ruiz;Ruiz;1976-04-08;F;2018-02-21;Surco;Lima;natalia.ruiz111@gmail.com;960254197;Independiente;Pyme;11292.99;BLOQUEADO
+13258204;Ricardo;Gonzalez;Silva;1980-11-12;F;2018-02-21;Arequipa;Arequipa;ricardo.gonzalez496@gmail.com;986654904;Estudiante;Pyme;6514.89;ACTIVO
+66564528;Pããolãã;Ruiz;Mendoza;1956-04-02;F;2018-02-14;Villa El Salvador;Lima;paola.ruiz251@gmail.com;955939127;Estudiante;Preferente;8361.42;INACTIVO
+83587658;Ricardo;Chavez;Rodriguez;1964-02-18;F;2018-02-03;Trujillo;La Libertad;ricardo.chavez654@gmail.com;954308889;Dependiente;Banca Privada;15367.0;ACTIVO
+26392997;Luis;Sanchez;Moreno;;F;2018-01-13;Lince;Lima;luis.sanchez699@gmail.com;991538809;Dependiente;Preferente;21980.09;BLOQUEADO
+41016296;Fernando;Silva;Moreno;1958-09-02;F;2017-12-10;San Isidro;Lima;fernando.silva232@gmail.com;926961222;Profesional;Universitario;2489.15;INACTIVO
+48936873;Carmen;Reyes;Cruz;;M;2017-12-07;Surco;Lima;carmen.reyes825@gmail.com;914639479;Ama de casa;Preferente;21287.26;ACTIVO
+53951266;Miguã©L;Ruiz;Ramirez;;F;2017-11-11;Arequipa;Arequipa;miguel.ruiz908@gmail.com;951117501;Funcionario publico;Universitario;10734.92;ACTIVO
+78333206;Roberto;Gomez;Gonzalez;1993-04-10;F;2017-10-29;San Borja;Lima;roberto.gomez690@gmail.com;942551951;Funcionario publico;Universitario;23952.0;ACTIVO
+43846242;Diego;Moreno;Alvarez;;F;2017-10-22;La Molina;Lima;diego.moreno108@gmail.com;981463678;Ama de casa;Retail;9697.21;ACTIVO
+50078776;Sofia;Alvarez;Gonzalez;1975-02-11;F;2017-10-07;Los Olivos;Lima;sofia.alvarez751@gmail.com;971480795;Jubilado;Universitario;;ACTIVO
+77042956;Ricardo;Ramos;Herrera;1993-03-31;F;2017-10-02;San Isidro;Lima;ricardo.ramos778@gmail.com;927822283;Dependiente;Retail;7349.25;ACTIVO
+33225974;Claudia;Ruiz;Ramirez;1953-10-04;M;2017-09-21;Villa El Salvador;Lima;claudia.ruiz947@gmail.com;987427916;;Preferente;7147.38;INACTIVO
+38529759;Silvia;Vargas;Garcia;1954-06-12;M;2017-09-10;San Borja;Lima;silvia.vargas9@gmail.com;979372434;Empresario;Pyme;3466.03;ACTIVO
+81360462;Juan;Castillo;Castillo;1982-08-02;F;2017-08-10;Ate;Lima;juan.castillo11@gmail.com;929475124;Independiente;Pyme;18998.47;ACTIVO
+88024809;Oscar;Chavez;Garcia;1982-09-27;F;2017-07-01;Independencia;Lima;oscar.chavez264@gmail.com;971400751;Dependiente;Preferente;15681.72;ACTIVO
+16718194;Eduardo;Torres;Rivera;1987-09-16;F;2017-06-07;San Miguel;Lima;;971885686;Empresario;Preferente;17992.07;ACTIVO
+93199464;Eduardo;Rodriguez;Reyes;1973-12-24;F;2017-05-11;Cusco;Cusco;eduardo.rodriguez153@gmail.com;986748863;Empresario;Pyme;16592.41;ACTIVO
+DNI-90287027;Hugo;Sanchez;Flores;1975-05-16;M;2017-05-06;San Miguel;Lima;hugo.sanchez715@gmail.com;932996678;Funcionario publico;Pyme;9114.61;ACTIVO
+83436648;Claudia;Cruz;Diaz;1986-01-10;M;2017-04-11;Villa El Salvador;Lima;claudia.cruz112@gmail.com;954772871;Independiente;Pyme;19016.85;ACTIVO
+47968920;Martin;Silva;Silva;1976-09-30;F;2017-04-07;Miraflores;Lima;martin.silva997@gmail.com;959343392;Dependiente;Retail;19372.09;ACTIVO
+75309905;Maria;Gutierrez;Ruiz;1993-03-11;M;2017-04-07;La Molina;Lima;maria.gutierrez798@gmail.com;961446186;Estudiante;Pyme;21168.15;ACTIVO
+90953919;Maria;Gutierrez;Lopez;1970-12-19;M;2017-03-26;Villa El Salvador;Lima;maria.gutierrez439@gmail.com;934626694;Ama de casa;Preferente;3465.82;ACTIVO
+44645895;Paola;Rodriguez;Moreno;1967-04-20;F;2017-03-21;Independencia;Lima;paola.rodriguez927@gmail.com;966754080;Independiente;Preferente;19410.44;ACTIVO
+31397178;Natalia;Ortiz;Ramirez;;F;2017-03-21;San Miguel;Lima;natalia.ortiz384@gmail.com;932268944;Ama de casa;Pyme;10506.56;INACTIVO
+27753076;Victor;Sanchez;Ramirez;1951-03-20;F;2017-02-27;Cusco;Cusco;;976700295;Profesional;Pyme;;ACTIVO
+65996755;Oscar;Mendoza;Torres;1961-08-23;M;2017-02-19;La Molina;Lima;oscar.mendoza105@gmail.com;991250433;Dependiente;Banca Privada;6449.74;BLOQUEADO
+79671738;Martin;Sanchez;Chavez;1958-10-03;F;2017-02-13;Los Olivos;Lima;martin.sanchez658@gmail.com;995804835;Dependiente;Preferente;23872.9;ACTIVO
+68171472;Daniela;Cruz;Ramirez;1963-11-09;M;2017-02-11;Lince;Lima;daniela.cruz515@gmail.com;955283955;Ama de casa;Preferente;21183.45;ACTIVO
+56701081;Carmen;Rivera;Castillo;2001-12-06;F;2017-01-29;Lince;Lima;carmen.rivera885@gmail.com;949933558;Ama de casa;Retail;4028.88;INACTIVO
+38630874;Gabriela;Ruiz;Herrera;1989-11-04;M;2017-01-14;La Molina;Lima;gabriela.ruiz861@gmail.com;942777277;Ama de casa;Preferente;22595.22;ACTIVO
+17967395;Ricardo;Castillo;Chavez;2000-05-02;F;2017-01-02;San Isidro;Lima;ricardo.castillo997@gmail.com;952478264;Funcionario publico;Universitario;14039.6;INACTIVO
+19487843;Rosa;Castillo;Silva;1991-10-20;F;2016-12-24;Trujillo;La Libertad;rosa.castillo803@gmail.com;997220097;Profesional;Pyme;23860.29;ACTIVO
+66485584;Luis;Flores;Flores;1989-08-24;M;2016-12-18;Los Olivos;Lima;luis.flores651@gmail.com;991083436;Ama de casa;Universitario;19438.46;INACTIVO
+34048707;Sergio;Moreno;Cruz;1965-12-23;M;2016-12-16;Trujillo;La Libertad;sergio.moreno420@gmail.com;995049922;Empresario;Universitario;19583.82;ACTIVO
+69587823;Juan;Ramirez;Perez;1995-08-01;F;2016-12-12;Villa El Salvador;Lima;juan.ramirez509@gmail.com;958250303;Profesional;Universitario;;ACTIVO
+68899944;Daniela;Rodriguez;Mendoza;;F;2016-11-27;Arequipa;Arequipa;daniela.rodriguez839@gmail.com;948069573;Funcionario publico;Retail;22088.03;ACTIVO
+58203296;Fernando;Rivera;Torres;1994-04-18;F;2016-11-26;San Miguel;Lima;fernando.rivera819@gmail.com;968689904;Ama de casa;Universitario;3282.76;ACTIVO
+47553383;Jorge;Reyes;Rojas;1985-05-15;M;2016-10-27;San Isidro;Lima;jorge.reyes979@gmail.com;996574994;Dependiente;Preferente;23710.53;ACTIVO
+13943869;Alejandra;Ramirez;Reyes;1994-11-03;F;2016-10-06;Surco;Lima;alejandra.ramirez72@gmail.com;957654053;Dependiente;Preferente;3870.14;INACTIVO
+65754355;Isabel;Castillo;Rojas;1961-05-21;F;2016-08-29;Cusco;Cusco;isabel.castillo88@gmail.com;915729636;Jubilado;Banca Privada;15919.75;ACTIVO
+91609017;Victor;Martinez;Martinez;;F;2016-08-21;La Molina;Lima;;985291546;Empresario;Preferente;10718.96;BLOQUEADO
+33218055;Marta;Silva;Alvarez;1999-04-10;M;2016-08-18;La Molina;Lima;marta.silva42@gmail.com;933560242;Ama de casa;Retail;11051.99;ACTIVO
+77999747;Marta;Martinez;Gutierrez;1996-03-04;F;2016-08-09;Surco;Lima;;913128469;Independiente;Pyme;15138.11;ACTIVO
+26328501;Jose;Ramos;Gutierrez;1998-06-03;M;2016-08-07;San Borja;Lima;jose.ramos965@gmail.com;987499490;Empresario;Banca Privada;4087.87;ACTIVO
+37823972;Rosa;Rodriguez;Gomez;1958-02-16;F;2016-08-04;Magdalena;Lima;;983031008;Ama de casa;Pyme;19396.06;ACTIVO
+99492533;Jorge;Reyes;Cruz;1972-04-07;F;2016-08-01;Cusco;Cusco;jorge.reyes57@gmail.com;936710874;Profesional;Preferente;20927.61;ACTIVO
+68762647;Victor;Ruiz;Torres;1995-02-21;M;2016-07-28;Surco;Lima;victor.ruiz263@gmail.com;;Funcionario publico;Banca Privada;13704.51;BLOQUEADO
+42101264;Juan;Moreno;Ramirez;1983-10-14;M;2016-06-29;Barranco;Lima;juan.moreno408@gmail.com;927322167;Jubilado;Pyme;18065.9;ACTIVO
+41916987;Sofia;Ruiz;Chavez;1952-01-12;F;2016-05-17;San Borja;Lima;sofia.ruiz269@gmail.com;996473315;Estudiante;Pyme;3144.58;ACTIVO
+43860809;Oscar;Torres;Herrera;1991-03-22;F;2016-05-09;Magdalena;Lima;oscar.torres515@gmail.com;940863838;;Preferente;8764.67;ACTIVO
+41044186;Luis;Cruz;Ruiz;1968-03-29;F;2016-04-09;San Borja;Lima;luis.cruz965@gmail.com;924803199;Jubilado;Preferente;18694.4;ACTIVO
+77496366;Sofia;Silva;Vargas;;F;2016-03-16;Miraflores;Lima;sofia.silva314@gmail.com;983566127;Estudiante;Preferente;24815.99;ACTIVO
+DNI-43355088;Silvia;Mendoza;Mendoza;;F;2016-02-14;Surco;Lima;silvia.mendoza825@gmail.com;951673256;Estudiante;Banca Privada;6645.26;BLOQUEADO
+48988039;Sergio;Martinez;Rojas;1951-07-18;F;2016-02-13;Chorrillos;Lima;sergio.martinez808@gmail.com;936663728;Jubilado;Preferente;15547.68;ACTIVO
+86118972;Oscar;Morales;Lopez;1967-03-28;M;2016-01-11;San Miguel;Lima;oscar.morales878@gmail.com;997280114;Estudiante;Retail;23736.75;ACTIVO
+72921130;Diego;Martinez;Rodriguez;1967-10-12;M;2016-01-06;La Molina;Lima;;933432534;Jubilado;Pyme;5771.43;ACTIVO
+84221202;Juan;Rivera;Ramos;1989-07-21;M;2015-12-31;San Borja;Lima;juan.rivera671@gmail.com;981434949;Empresario;Preferente;8782.93;ACTIVO
+30363558;Carmen;Garcia;Jimenez;1998-12-11;F;2015-12-21;Arequipa;Arequipa;carmen.garcia175@gmail.com;;Profesional;Preferente;20218.61;ACTIVO
+12484578;Carmen;Gonzalez;Jimenez;1968-01-14;F;2015-12-20;Independencia;Lima;;951973160;Ama de casa;Retail;19755.0;ACTIVO
+57179956;Juan;Sanchez;Martinez;;F;2015-12-06;Magdalena;Lima;juan.sanchez789@gmail.com;944578528;Ama de casa;Universitario;22360.24;ACTIVO
+63810877;Elena;Diaz;Martinez;1991-05-02;M;2015-12-03;Los Olivos;Lima;elena.diaz702@gmail.com;991457072;Dependiente;Retail;14405.75;ACTIVO
+DNI-56722162;Pedro;Rodriguez;Silva;1999-08-22;F;2015-12-03;Ate;Lima;pedro.rodriguez619@gmail.com;956647464;Jubilado;Preferente;18184.25;BLOQUEADO
+80914315;Miguel;Ruiz;Jimenez;;M;2015-11-25;Chorrillos;Lima;miguel.ruiz411@gmail.com;949233441;Dependiente;Retail;4342.73;ACTIVO
+93085547;Silviãã;Perez;Morales;1984-01-21;F;2015-11-16;Miraflores;Lima;silvia.perez182@gmail.com;967236138;Profesional;Retail;951.61;ACTIVO
+36377193;Juan;Gomez;Herrera;2000-09-04;M;2015-10-30;Miraflores;Lima;juan.gomez914@gmail.com;980796777;Estudiante;Banca Privada;15230.45;ACTIVO
+DNI-37171882;Natalia;Moreno;Rojas;1974-04-13;F;2015-10-06;Ate;Lima;natalia.moreno663@gmail.com;983647861;Profesional;Universitario;21326.42;ACTIVO
+80712317;Alejandra;Castillo;Gonzalez;;M;2015-09-20;Independencia;Lima;alejandra.castillo423@gmail.com;999293651;Profesional;Pyme;24399.6;INACTIVO
+33893360;Maria;Garcia;Perez;1950-03-12;F;2015-09-09;Chiclayo;Lambayeque;maria.garcia319@gmail.com;916965574;Independiente;Universitario;24656.65;BLOQUEADO
+42201650;Sergio;Reyes;Ramos;1968-07-12;M;2015-09-08;Miraflores;Lima;sergio.reyes260@gmail.com;996655017;Empresario;Preferente;1896.09;ACTIVO
+69132190;Maria;Ortiz;Herrera;1969-04-03;F;2015-08-18;Chorrillos;Lima;maria.ortiz686@gmail.com;988131303;Profesional;Retail;22518.41;ACTIVO
+83531529;Elena;Castillo;Perez;1994-09-25;F;2015-08-15;Surco;Lima;elena.castillo785@gmail.com;994704977;Ama de casa;Retail;21377.72;ACTIVO
+66960157;Luis;Flores;Diaz;1979-04-27;M;2015-08-03;Barranco;Lima;luis.flores378@gmail.com;933847483;Dependiente;Banca Privada;20230.59;BLOQUEADO
+64221019;Andres;Sanchez;Ramos;;M;2015-07-29;Magdalena;Lima;andres.sanchez701@gmail.com;982293578;Independiente;Preferente;6877.85;ACTIVO
+40500871;Martin;Diaz;Sanchez;1989-03-28;M;2015-07-27;Arequipa;Arequipa;martin.diaz832@gmail.com;982122761;Jubilado;Pyme;20701.24;ACTIVO
+22357126;Martin;Mendoza;Rivera;1996-07-20;M;2015-07-13;Lince;Lima;martin.mendoza957@gmail.com;964479590;Jubilado;Retail;13401.88;ACTIVO
+28465887;Claudia;Cruz;Castillo;1952-04-10;M;2015-07-11;Callao;Callao;claudia.cruz161@gmail.com;944025871;Estudiante;Retail;18011.34;ACTIVO
+74325893;Maria;Ramirez;Torres;1962-09-26;F;2015-06-20;Miraflores;Lima;maria.ramirez948@gmail.com;998741645;;Preferente;3997.34;ACTIVO
+64315211;Andres;Rojas;Rivera;1984-03-07;F;2015-05-27;Magdalena;Lima;andres.rojas246@gmail.com;976473653;Funcionario publico;Universitario;17508.45;ACTIVO
+49046947;Pedro;Gomez;Perez;1972-12-06;F;2015-05-24;Magdalena;Lima;pedro.gomez43@gmail.com;913387478;Funcionario publico;Pyme;17517.9;ACTIVO
+65967817;Maria;Castillo;Diaz;1959-02-10;F;2015-05-13;Miraflores;Lima;maria.castillo66@gmail.com;999886413;Empresario;Banca Privada;15587.16;ACTIVO
+59375160;Fernando;Rivera;Ortiz;1986-07-01;M;2015-04-12;Barranco;Lima;fernando.rivera655@gmail.com;951584028;Empresario;Retail;10300.48;ACTIVO
+22028513;Roberto;Lopez;Gonzalez;2001-06-07;M;2015-04-05;Barranco;Lima;roberto.lopez221@gmail.com;976259622;Jubilado;Preferente;17614.11;ACTIVO
+42589558;Pedro;Flores;Rivera;1989-01-19;M;2015-03-31;Lince;Lima;pedro.flores46@gmail.com;970994263;Jubilado;Retail;20843.87;ACTIVO
+31686218;Andres;Jimenez;Perez;2000-01-06;F;2015-03-21;Trujillo;La Libertad;andres.jimenez301@gmail.com;957887227;Dependiente;Retail;14647.42;ACTIVO
+99256322;Miguel;Jimenez;Herrera;1987-05-21;F;2015-03-10;Chorrillos;Lima;miguel.jimenez514@gmail.com;981370067;Ama de casa;Pyme;16688.66;ACTIVO
+88769882;Alejandra;Ramirez;Diaz;;F;2015-02-26;Chiclayo;Lambayeque;alejandra.ramirez334@gmail.com;957266442;;Banca Privada;11809.87;ACTIVO
+90690421;Carlos;Perez;Ramos;1956-01-16;M;2015-02-17;San Isidro;Lima;carlos.perez653@gmail.com;961494625;Funcionario publico;Banca Privada;13516.55;INACTIVO
+52532112;Fernando;Gonzalez;Garcia;1979-09-07;F;2015-01-18;Independencia;Lima;fernando.gonzalez182@gmail.com;980712405;Estudiante;Retail;8411.7;ACTIVO
+62371298;Martin;Sanchez;Rodriguez;1961-07-07;M;2015-01-17;Los Olivos;Lima;martin.sanchez255@gmail.com;968592776;Ama de casa;Preferente;13792.39;ACTIVO
+79997619;Juan;Flores;Gutierrez;1991-06-26;M;2015-01-01;La Molina;Lima;juan.flores105@gmail.com;953729174;Empresario;Preferente;20601.93;ACTIVO
+58185126;Isabel;Torres;Vargas;;F;2014-12-18;Ate;Lima;isabel.torres284@gmail.com;999006406;Empresario;Universitario;18249.66;INACTIVO
+71904609;Patricia;Chavez;Mendoza;1956-06-08;F;2014-12-14;Independencia;Lima;patricia.chavez374@gmail.com;935806486;Funcionario publico;Pyme;20659.48;BLOQUEADO
+40799357;Ricardo;Ramos;Cruz;1954-07-21;F;2014-12-06;San Borja;Lima;ricardo.ramos905@gmail.com;986254537;Empresario;Banca Privada;5440.95;INACTIVO
+77613847;Alejandra;Alvarez;Diaz;1970-05-30;M;2014-11-11;Piura;Piura;alejandra.alvarez884@gmail.com;948951257;Estudiante;Preferente;3431.87;ACTIVO
+71801267;Fernando;Jimenez;Vargas;1956-12-14;F;2014-10-25;Los Olivos;Lima;fernando.jimenez31@gmail.com;941233279;Funcionario publico;Pyme;12439.69;INACTIVO
+86788518;Daniela;Martinez;Castillo;1993-06-18;F;2014-10-07;Barranco;Lima;daniela.martinez856@gmail.com;930376244;Jubilado;Banca Privada;4191.41;ACTIVO
+25576958;Jorge;Ortiz;Lopez;1976-07-19;M;2014-09-27;Los Olivos;Lima;jorge.ortiz233@gmail.com;981300478;Dependiente;Preferente;23755.57;INACTIVO
+87359986;Pedro;Sanchez;Ruiz;1950-04-21;M;2014-09-20;Chiclayo;Lambayeque;pedro.sanchez659@gmail.com;985107933;Profesional;Preferente;7003.59;INACTIVO
+84343473;Isabel;Perez;Diaz;;F;2014-09-05;Callao;Callao;isabel.perez349@gmail.com;959172400;Ama de casa;Banca Privada;;INACTIVO
+79602756;Luis;Silva;Sanchez;1991-11-27;F;2014-08-09;Ate;Lima;luis.silva279@gmail.com;968702484;Dependiente;Retail;5028.66;BLOQUEADO
+74266578;Fernando;Rivera;Ruiz;1950-05-28;M;2014-08-05;Barranco;Lima;fernando.rivera902@gmail.com;962921736;Empresario;Universitario;14916.15;ACTIVO
+14522642;Miguel;Reyes;Jimenez;1966-05-23;F;2014-07-11;La Molina;Lima;miguel.reyes603@gmail.com;945544393;Empresario;Preferente;15954.85;INACTIVO
+71778685;Martin;Chavez;Cruz;;M;2014-07-08;Barranco;Lima;martin.chavez825@gmail.com;999273588;Empresario;Pyme;2329.91;BLOQUEADO
+84182995;Patricia;Ramos;Cruz;1994-04-30;F;2014-06-10;San Isidro;Lima;patricia.ramos23@gmail.com;923918943;Profesional;Retail;1941.71;ACTIVO
+90782759;Andres;Gutierrez;Alvarez;1960-08-31;M;2014-05-13;Surco;Lima;andres.gutierrez548@gmail.com;925895951;Estudiante;Pyme;22134.96;ACTIVO
+64352525;Daniela;Ruiz;Torres;1962-05-07;F;2014-05-11;Villa El Salvador;Lima;daniela.ruiz707@gmail.com;930954724;Jubilado;Preferente;14055.24;ACTIVO
+89292507;Eduardo;Diaz;Morales;1990-04-03;M;2014-04-22;San Borja;Lima;eduardo.diaz311@gmail.com;982506980;Funcionario publico;Retail;22679.82;ACTIVO
+91619812;Pedro;Gonzalez;Reyes;1973-07-08;M;2014-04-01;San Isidro;Lima;pedro.gonzalez533@gmail.com;919978838;Estudiante;Pyme;16975.82;ACTIVO
+12755880;Hugo;Torres;Mendoza;;M;2014-04-01;Ate;Lima;hugo.torres144@gmail.com;951021189;Dependiente;Retail;20298.16;BLOQUEADO
+26010128;Claudia;Martinez;Ortiz;1967-09-20;F;2014-03-28;Ate;Lima;claudia.martinez783@gmail.com;925430329;Empresario;Universitario;19569.99;BLOQUEADO
+DNI-51364885;Eduardo;Lopez;Lopez;1975-02-10;M;2014-03-19;Chorrillos;Lima;eduardo.lopez962@gmail.com;981187580;Independiente;Universitario;5180.96;ACTIVO
+39621567;Roberto;Garcia;Gomez;;M;2014-03-07;San Isidro;Lima;roberto.garcia212@gmail.com;938637081;Profesional;Retail;;ACTIVO
+63678324;Fernando;Alvarez;Moreno;1980-07-07;F;2014-03-06;Villa El Salvador;Lima;fernando.alvarez492@gmail.com;997017543;;Pyme;16625.04;ACTIVO
+DNI-42522318;Silvia;Ramirez;Torres;1962-02-05;F;2014-03-02;Los Olivos;Lima;silvia.ramirez744@gmail.com;990254238;Dependiente;Retail;3865.04;ACTIVO
+67495965;Juan;Cruz;Silva;1956-04-07;F;2014-02-18;Surco;Lima;juan.cruz808@gmail.com;960273250;Dependiente;Preferente;18719.74;ACTIVO
+71688548;Natalia;Ortiz;Lopez;2002-01-11;F;2014-02-18;Callao;Callao;natalia.ortiz565@gmail.com;929565943;Jubilado;Banca Privada;20677.47;INACTIVO
+46736930;Rosa;Cruz;Perez;1958-07-22;M;2014-02-16;San Isidro;Lima;rosa.cruz67@gmail.com;959171664;Dependiente;Universitario;;ACTIVO
+70455661;Lucia;Rojas;Chavez;1978-01-04;F;2014-02-08;San Isidro;Lima;lucia.rojas446@gmail.com;934132267;Dependiente;Universitario;5979.09;ACTIVO
+38893464;Roberto;Morales;Rivera;1950-08-15;F;2014-02-03;Arequipa;Arequipa;roberto.morales327@gmail.com;947179753;Jubilado;Universitario;15234.19;ACTIVO
+73644952;Gabriela;Garcia;Rojas;1980-10-02;M;2014-01-01;San Miguel;Lima;gabriela.garcia956@gmail.com;945643534;Jubilado;Retail;4000.67;ACTIVO
+30572033;Ricardo;Sanchez;Flores;1996-10-22;F;2013-12-11;Lince;Lima;ricardo.sanchez298@gmail.com;;Empresario;Banca Privada;20660.48;ACTIVO
+21562260;Jorge;Sanchez;Diaz;1952-06-01;F;2013-11-10;Villa El Salvador;Lima;jorge.sanchez499@gmail.com;985030383;Estudiante;Retail;5415.44;ACTIVO
+87739775;Paola;Chavez;Ortiz;2001-07-07;M;2013-11-09;Ate;Lima;paola.chavez537@gmail.com;959635001;Independiente;Universitario;821.15;ACTIVO
+32744668;Lucia;Perez;Rivera;1951-04-20;M;2013-11-07;San Borja;Lima;lucia.perez311@gmail.com;945836311;Ama de casa;Universitario;10954.58;ACTIVO
+88741094;Daniela;Chavez;Castillo;1979-04-06;M;2013-10-31;Chiclayo;Lambayeque;daniela.chavez476@gmail.com;974681332;Empresario;Pyme;18787.73;ACTIVO
+35918299;Sergio;Alvarez;Garcia;1987-11-04;M;2013-10-20;San Miguel;Lima;sergio.alvarez441@gmail.com;996090725;Empresario;Banca Privada;15157.72;ACTIVO
+41450411;Natalia;Castillo;Jimenez;1985-02-22;M;2013-10-08;Callao;Callao;natalia.castillo275@gmail.com;939528997;Estudiante;Retail;15092.67;ACTIVO
+67650055;Luis;Garcia;Ramos;1965-10-11;F;2013-09-28;Callao;Callao;luis.garcia408@gmail.com;946907846;Independiente;Preferente;11752.2;INACTIVO
+95027942;Carlos;Castillo;Rivera;1973-06-19;M;2013-09-21;Independencia;Lima;carlos.castillo524@gmail.com;940864153;Dependiente;Preferente;10413.76;ACTIVO
+83543831;Luis;Silva;Sanchez;1978-08-03;F;2013-09-04;Lince;Lima;luis.silva755@gmail.com;914720187;Ama de casa;Banca Privada;1656.86;ACTIVO
+83340290;Diego;Herrera;Moreno;2000-07-02;F;2013-08-25;Surco;Lima;diego.herrera26@gmail.com;937618746;Profesional;Retail;24758.24;ACTIVO
+26785088;Hugo;Rodriguez;Jimenez;;F;2013-08-07;Arequipa;Arequipa;hugo.rodriguez907@gmail.com;987683379;Independiente;Retail;6995.55;ACTIVO
+27557789;Claudia;Rodriguez;Garcia;1983-06-03;F;2013-07-09;Surco;Lima;claudia.rodriguez368@gmail.com;974586831;Independiente;Retail;9331.12;ACTIVO
+89142804;Rosa;Rodriguez;Rodriguez;1995-12-14;M;2013-07-09;Independencia;Lima;rosa.rodriguez33@gmail.com;965079688;Dependiente;Universitario;8390.67;ACTIVO
+54902188;Gabriela;Gutierrez;Moreno;1966-09-03;F;2013-06-30;Arequipa;Arequipa;gabriela.gutierrez997@gmail.com;988818513;Estudiante;Retail;3572.34;ACTIVO
+76654726;Carlos;Sanchez;Rojas;1969-02-10;M;2013-06-29;San Isidro;Lima;carlos.sanchez939@gmail.com;983727799;Empresario;Pyme;22293.25;BLOQUEADO
+59662573;Oscar;Cruz;Rodriguez;1982-08-19;F;2013-06-19;Surco;Lima;oscar.cruz556@gmail.com;992855898;Funcionario publico;Preferente;24226.87;ACTIVO
+11267132;Martin;Ortiz;Ramos;1987-09-21;F;2013-06-07;Villa El Salvador;Lima;martin.ortiz22@gmail.com;938737713;Profesional;Preferente;23514.63;ACTIVO
+79262040;Silvia;Alvarez;Ramos;1952-05-20;F;2013-05-19;San Borja;Lima;silvia.alvarez351@gmail.com;939985727;Independiente;Pyme;14642.97;ACTIVO
+44815062;Martin;Ortiz;Cruz;1984-02-23;F;2013-05-18;La Molina;Lima;martin.ortiz673@gmail.com;968091190;Jubilado;Pyme;23455.89;ACTIVO
+14600289;Andres;Ruiz;Rivera;1956-08-11;F;2013-05-05;La Molina;Lima;andres.ruiz688@gmail.com;939613012;Ama de casa;Retail;12696.46;ACTIVO
+30191278;Carmen;Diaz;Alvarez;2002-05-08;M;2013-04-24;Trujillo;La Libertad;carmen.diaz613@gmail.com;950817645;Estudiante;Pyme;15758.88;INACTIVO
+60570794;Daniela;Perez;Morales;1984-09-21;F;2013-04-22;Los Olivos;Lima;daniela.perez933@gmail.com;917911137;Ama de casa;Banca Privada;5911.33;ACTIVO
+72820408;Daniela;Lopez;Ramos;1961-10-17;M;2013-04-04;Villa El Salvador;Lima;daniela.lopez554@gmail.com;937707038;Jubilado;Universitario;1834.7;ACTIVO
+90850163;Daniela;Ramos;Ramirez;1964-02-12;F;2013-04-03;Cusco;Cusco;daniela.ramos373@gmail.com;937874583;Ama de casa;Preferente;16952.16;ACTIVO
+58540168;Natalia;Diaz;Ortiz;1986-10-21;M;2013-03-11;Trujillo;La Libertad;natalia.diaz479@gmail.com;988050620;Funcionario publico;Pyme;18411.69;ACTIVO
+DNI-36338888;Paola;Martinez;Perez;1984-02-12;F;2013-03-11;Villa El Salvador;Lima;paola.martinez982@gmail.com;;Estudiante;Banca Privada;5594.35;ACTIVO
+42393899;Eduardo;Mendoza;Rodriguez;1983-03-30;M;2013-02-17;Callao;Callao;eduardo.mendoza282@gmail.com;957669057;Funcionario publico;Retail;23808.99;INACTIVO
+90791059;Natalia;Ramirez;Rojas;;M;2013-02-13;Trujillo;La Libertad;natalia.ramirez429@gmail.com;999077048;Profesional;Banca Privada;14810.78;BLOQUEADO
+59287324;Gabriela;Flores;Martinez;1962-02-01;M;2013-02-04;Los Olivos;Lima;gabriela.flores250@gmail.com;976252019;Estudiante;Pyme;2559.38;ACTIVO
+20362058;Ricardo;Ruiz;Rivera;1976-10-30;M;2013-01-08;Ate;Lima;ricardo.ruiz519@gmail.com;;Independiente;Pyme;7747.4;INACTIVO
+98480539;Elena;Chavez;Cruz;1985-07-12;F;2013-01-06;Lince;Lima;elena.chavez911@gmail.com;940083278;Profesional;Banca Privada;7736.52;ACTIVO
+91293103;Ana;Ramos;Chavez;1959-06-04;F;2012-12-04;Cusco;Cusco;ana.ramos20@gmail.com;;Empresario;Retail;11305.71;ACTIVO
+91605415;Carmen;Mendoza;Gomez;1992-05-11;M;2012-12-02;Los Olivos;Lima;carmen.mendoza191@gmail.com;945719872;Jubilado;Preferente;;ACTIVO
+15735531;Elena;Mendoza;Reyes;1956-09-20;M;2012-11-29;Los Olivos;Lima;;921394287;Funcionario publico;Banca Privada;16707.2;ACTIVO
+44442866;Diã©Go;Jimenez;Silva;1996-09-09;F;2012-11-13;San Miguel;Lima;diego.jimenez954@gmail.com;922787309;Jubilado;Universitario;21706.25;ACTIVO
+21237252;Ricardo;Chavez;Ramos;1950-09-23;M;2012-11-12;Piura;Piura;ricardo.chavez254@gmail.com;953819037;Dependiente;Retail;3663.6;INACTIVO
+32803484;Paola;Cruz;Diaz;1983-07-31;F;2012-11-10;Magdalena;Lima;paola.cruz815@gmail.com;944166862;Jubilado;Pyme;20659.37;ACTIVO
+92590020;Jose;Gomez;Rodriguez;1972-09-27;M;2012-10-18;Chiclayo;Lambayeque;jose.gomez30@gmail.com;992066599;Estudiante;Banca Privada;24207.23;ACTIVO
+25573080;Pedro;Morales;Gomez;1994-12-24;F;2012-09-28;Chorrillos;Lima;pedro.morales642@gmail.com;925936181;Independiente;Banca Privada;11032.86;BLOQUEADO
+35670630;Martin;Alvarez;Ramirez;1959-05-07;M;2012-09-24;Piura;Piura;martin.alvarez396@gmail.com;928314311;Funcionario publico;Pyme;18066.14;ACTIVO
+88445830;Pedro;Gonzalez;Mendoza;1955-04-29;M;2012-09-18;Villa El Salvador;Lima;pedro.gonzalez378@gmail.com;975479574;Independiente;Banca Privada;6972.7;ACTIVO
+97049595;Maria;Ruiz;Gomez;1985-10-19;F;2012-09-12;Callao;Callao;maria.ruiz92@gmail.com;918861679;Independiente;Universitario;10097.02;ACTIVO
+75518273;Eduardo;Gutierrez;Diaz;1951-03-04;M;2012-09-11;Arequipa;Arequipa;eduardo.gutierrez712@gmail.com;916059922;Estudiante;Universitario;7161.92;INACTIVO
+42272836;Jose;Garcia;Gomez;1952-06-01;F;2012-09-05;Chorrillos;Lima;jose.garcia975@gmail.com;;Empresario;Preferente;;ACTIVO
+27331951;Claudia;Rojas;Mendoza;1970-05-22;M;2012-08-18;Ate;Lima;claudia.rojas991@gmail.com;968715762;Estudiante;Universitario;17770.59;ACTIVO
+66375796;Marta;Mendoza;Flores;1974-10-14;F;2012-08-13;Surco;Lima;marta.mendoza567@gmail.com;910480257;Independiente;Universitario;2060.17;BLOQUEADO
+66376646;Isabel;Gomez;Silva;1985-07-29;M;2012-08-08;San Borja;Lima;isabel.gomez143@gmail.com;;Ama de casa;Preferente;8321.71;ACTIVO
+65510875;Luis;Ramirez;Rojas;1973-05-27;F;2012-07-08;Ate;Lima;luis.ramirez561@gmail.com;952987906;Estudiante;Preferente;23931.89;ACTIVO
+22000579;Carmen;Gutierrez;Morales;;F;2012-07-07;Barranco;Lima;carmen.gutierrez835@gmail.com;912117284;Estudiante;Pyme;;ACTIVO
+97830779;Carlos;Ramirez;Gonzalez;;F;2012-06-29;Surco;Lima;carlos.ramirez296@gmail.com;993732891;Funcionario publico;Pyme;24043.45;BLOQUEADO
+18098492;Martin;Gomez;Ruiz;1952-02-21;F;2012-06-27;Cusco;Cusco;martin.gomez842@gmail.com;981998627;Dependiente;Universitario;8786.64;INACTIVO
+88723335;Pedro;Jimenez;Moreno;2000-10-09;M;2012-05-19;Chiclayo;Lambayeque;pedro.jimenez424@gmail.com;997552532;Profesional;Universitario;3690.95;ACTIVO
+78292172;Hugo;Vargas;Gutierrez;1978-06-16;M;2012-05-06;La Molina;Lima;hugo.vargas273@gmail.com;995624620;Jubilado;Retail;24363.54;ACTIVO
+83874973;Carmen;Garcia;Ramos;1972-01-06;F;2012-04-29;Trujillo;La Libertad;carmen.garcia668@gmail.com;995222274;Jubilado;Pyme;13924.16;ACTIVO
+18081779;Paola;Lopez;Morales;1995-01-23;M;2012-04-27;Piura;Piura;paola.lopez703@gmail.com;959762543;Funcionario publico;Banca Privada;24004.14;ACTIVO
+DNI-92373858;Fernando;Diaz;Torres;1950-07-07;F;2012-04-18;Magdalena;Lima;fernando.diaz793@gmail.com;989128552;Independiente;Banca Privada;17176.8;ACTIVO
+58683169;Claudia;Ortiz;Flores;1983-05-15;F;2012-04-08;Barranco;Lima;claudia.ortiz464@gmail.com;976501463;Empresario;Universitario;19111.48;BLOQUEADO
+10725596;Carlos;Reyes;Reyes;1993-12-22;F;2012-03-13;Arequipa;Arequipa;carlos.reyes557@gmail.com;943815195;Funcionario publico;Preferente;22963.91;ACTIVO
+68924308;Victor;Sanchez;Martinez;1960-06-02;M;2012-03-07;Villa El Salvador;Lima;victor.sanchez518@gmail.com;956043615;Dependiente;Universitario;23384.47;ACTIVO
+99313279;Jose;Rodriguez;Ramos;1954-12-28;F;2012-02-22;Los Olivos;Lima;jose.rodriguez464@gmail.com;914172038;Dependiente;Banca Privada;16522.99;ACTIVO
+27388917;Maria;Alvarez;Mendoza;1980-05-06;F;2011-12-30;Surco;Lima;maria.alvarez238@gmail.com;998657944;Estudiante;Pyme;4633.26;ACTIVO
+46075236;Juan;Silva;Martinez;1999-01-13;M;2011-12-24;Ate;Lima;juan.silva706@gmail.com;963755356;Estudiante;Preferente;4722.47;BLOQUEADO
+89907450;Rosa;Silva;Garcia;2000-07-08;F;2011-11-16;San Isidro;Lima;rosa.silva674@gmail.com;988694050;Jubilado;Preferente;5455.42;INACTIVO
+60170895;Diego;Ramos;Gutierrez;1989-07-25;F;2011-11-06;Magdalena;Lima;diego.ramos706@gmail.com;921015804;Funcionario publico;Retail;10947.9;ACTIVO
+29435298;Sofia;Flores;Martinez;;M;2011-10-31;Los Olivos;Lima;sofia.flores315@gmail.com;923516962;Empresario;Banca Privada;2882.71;ACTIVO
+36892440;Alejandra;Ramirez;Ruiz;1965-06-06;M;2011-10-05;Chiclayo;Lambayeque;alejandra.ramirez260@gmail.com;971135928;Profesional;Preferente;21423.25;ACTIVO
+47771909;Andres;Gomez;Reyes;1969-08-19;M;2011-10-05;Arequipa;Arequipa;andres.gomez7@gmail.com;975110537;Profesional;Universitario;18059.91;ACTIVO
+69277772;Victor;Reyes;Garcia;1970-03-09;F;2011-09-12;Lince;Lima;victor.reyes321@gmail.com;961394739;Jubilado;Preferente;4947.93;ACTIVO
+24522838;Elena;Perez;Ramirez;1952-06-14;F;2011-08-27;Ate;Lima;elena.perez637@gmail.com;982449127;Estudiante;Banca Privada;4052.24;ACTIVO
+56990333;Ana;Jimenez;Vargas;;F;2011-08-22;Independencia;Lima;ana.jimenez381@gmail.com;942798972;Profesional;Banca Privada;23945.18;ACTIVO
+16297801;Eduardo;Mendoza;Herrera;1952-06-25;F;2011-08-20;Arequipa;Arequipa;eduardo.mendoza845@gmail.com;983954960;Independiente;Banca Privada;17012.49;ACTIVO
+28395157;Oscar;Castillo;Torres;;M;2011-08-03;San Miguel;Lima;oscar.castillo756@gmail.com;915560771;Empresario;Pyme;8451.19;ACTIVO
+17118399;Marta;Ramirez;Castillo;1953-05-07;F;2011-06-07;Cusco;Cusco;marta.ramirez619@gmail.com;929552804;Profesional;Pyme;2699.85;ACTIVO
+99535102;Silvia;Ruiz;Vargas;;F;2011-05-26;Surco;Lima;silvia.ruiz399@gmail.com;;Dependiente;Preferente;20727.89;ACTIVO
+88600968;Silvia;Rivera;Rodriguez;1964-07-23;F;2011-04-24;Trujillo;La Libertad;silvia.rivera482@gmail.com;958296632;Profesional;Retail;6679.64;ACTIVO
+79036764;Lucia;Silva;Alvarez;1958-12-24;F;2011-02-21;Callao;Callao;lucia.silva455@gmail.com;956068450;Empresario;Pyme;19802.39;ACTIVO
+35694537;Lucia;Ortiz;Herrera;1974-03-20;F;2011-02-01;Chorrillos;Lima;lucia.ortiz181@gmail.com;968511182;Estudiante;Universitario;15585.43;ACTIVO
+29217715;Luis;Reyes;Cruz;1980-10-26;M;2011-01-28;Chorrillos;Lima;luis.reyes771@gmail.com;944616163;Independiente;Banca Privada;20249.79;ACTIVO
+76777507;Ana;Vargas;Herrera;1954-07-21;M;2011-01-15;Barranco;Lima;ana.vargas718@gmail.com;972668805;;Preferente;4677.82;INACTIVO
+DNI-48201741;Miguel;Ortiz;Garcia;1970-02-28;F;2010-12-17;San Borja;Lima;miguel.ortiz345@gmail.com;940773733;Funcionario publico;Banca Privada;18697.1;ACTIVO
+70857827;Gabriela;Gutierrez;Torres;1967-08-19;M;2010-12-13;Independencia;Lima;gabriela.gutierrez694@gmail.com;976706962;Independiente;Pyme;8428.34;ACTIVO
+30010558;Maria;Herrera;Flores;1990-08-27;F;2010-12-09;Cusco;Cusco;maria.herrera146@gmail.com;936087216;Funcionario publico;Retail;22976.5;ACTIVO
+18032712;Silvia;Moreno;Lopez;1984-09-22;M;2010-12-08;La Molina;Lima;;986783361;Dependiente;Retail;8092.81;ACTIVO
+12549934;Oscar;Jimenez;Gutierrez;1968-09-08;F;2010-12-01;San Miguel;Lima;oscar.jimenez325@gmail.com;937689774;Empresario;Retail;1629.96;ACTIVO
+81124800;Eduardo;Herrera;Ramos;1950-11-25;F;2010-11-29;Piura;Piura;eduardo.herrera384@gmail.com;919480158;Ama de casa;Preferente;8104.86;ACTIVO
+99947369;Ana;Jimenez;Reyes;1973-10-05;M;2010-11-08;Miraflores;Lima;ana.jimenez588@gmail.com;918813838;Dependiente;Retail;10344.02;ACTIVO
+64425754;Natalia;Ramos;Torres;1998-10-31;M;2010-11-01;Piura;Piura;natalia.ramos103@gmail.com;924324243;Profesional;Universitario;5179.99;ACTIVO
+DNI-32901058;Sergio;Gomez;Gomez;1966-11-09;F;2010-10-23;Trujillo;La Libertad;sergio.gomez332@gmail.com;942113632;Dependiente;Preferente;23068.9;ACTIVO
+72752510;Jorge;Castillo;Moreno;1969-11-20;F;2010-10-08;Barranco;Lima;jorge.castillo920@gmail.com;916369229;Estudiante;Preferente;12224.78;BLOQUEADO
+67109893;Patricia;Moreno;Vargas;1960-01-01;M;2010-09-27;San Isidro;Lima;patricia.moreno172@gmail.com;937346804;;Universitario;17847.43;BLOQUEADO
+23402798;Fernando;Gomez;Cruz;1957-10-14;M;2010-09-08;Villa El Salvador;Lima;fernando.gomez425@gmail.com;945227985;Profesional;Pyme;22368.46;INACTIVO
+67365804;Elena;Ramirez;Gonzalez;;M;2010-09-05;Barranco;Lima;elena.ramirez2@gmail.com;986163528;Independiente;Retail;10801.69;ACTIVO
+86776967;Paola;Jimenez;Torres;;M;2010-08-18;Ate;Lima;paola.jimenez521@gmail.com;;Dependiente;Banca Privada;16995.21;ACTIVO
+69904100;Eduardo;Garcia;Herrera;1984-11-11;F;2010-07-26;Callao;Callao;eduardo.garcia471@gmail.com;938160296;Ama de casa;Banca Privada;17897.29;ACTIVO
+94433276;Elena;Rojas;Ortiz;1985-01-20;F;2010-07-16;Magdalena;Lima;elena.rojas628@gmail.com;960860277;Estudiante;Pyme;1297.56;BLOQUEADO
+92967331;Roberto;Lopez;Morales;1964-07-28;F;2010-07-10;Villa El Salvador;Lima;roberto.lopez171@gmail.com;930677463;Estudiante;Banca Privada;11775.79;ACTIVO
+50452639;Luis;Rodriguez;Rodriguez;1966-04-29;M;2010-07-05;Surco;Lima;luis.rodriguez414@gmail.com;966738571;Independiente;Banca Privada;8217.11;ACTIVO
+92094936;Paola;Cruz;Gutierrez;1971-05-27;F;2010-07-04;Piura;Piura;;995539182;Profesional;Retail;22218.75;ACTIVO
+19659378;Diego;Herrera;Flores;1951-03-16;F;2010-06-24;Cusco;Cusco;diego.herrera349@gmail.com;;Independiente;Universitario;11082.82;ACTIVO
+34922148;Jose;Silva;Herrera;1966-04-11;F;2010-06-15;San Borja;Lima;jose.silva408@gmail.com;976930585;Dependiente;Pyme;16018.74;ACTIVO
+13923040;Natalia;Morales;Torres;1982-09-15;F;2010-04-27;Miraflores;Lima;natalia.morales93@gmail.com;928660739;Empresario;Pyme;15848.06;ACTIVO
+48291118;Andres;Rojas;Lopez;1984-01-23;M;2010-04-16;Lince;Lima;andres.rojas848@gmail.com;973625985;Empresario;Retail;22455.12;ACTIVO
+43145458;Isabel;Garcia;Rojas;1970-05-04;M;2010-04-11;San Borja;Lima;;980280130;Jubilado;Pyme;24709.94;ACTIVO
+42187491;Fernando;Gutierrez;Jimenez;2002-03-03;F;2010-04-04;Trujillo;La Libertad;fernando.gutierrez88@gmail.com;993714773;Profesional;Pyme;12069.72;ACTIVO
+18620576;Eduardo;Diaz;Rodriguez;;F;2010-03-19;San Isidro;Lima;eduardo.diaz748@gmail.com;933155016;Estudiante;Universitario;3882.51;BLOQUEADO
+91466568;Elena;Martinez;Vargas;1994-11-10;M;2010-03-16;Callao;Callao;elena.martinez806@gmail.com;977685375;Funcionario publico;Universitario;23954.25;INACTIVO
+74424942;Martin;Chavez;Gutierrez;1983-07-02;F;2010-03-08;Chiclayo;Lambayeque;martin.chavez319@gmail.com;;Empresario;Pyme;19524.76;ACTIVO
+72953355;Eduardo;Diaz;Rodriguez;2000-01-21;M;2010-03-04;Chorrillos;Lima;eduardo.diaz83@gmail.com;972020224;Profesional;Pyme;9573.26;BLOQUEADO
+18584457;Luis;Garcia;Ortiz;1984-08-22;F;2010-03-04;Cusco;Cusco;luis.garcia381@gmail.com;951826651;Jubilado;Retail;4664.07;ACTIVO
+65007023;Diego;Chavez;Ortiz;1987-03-20;M;2010-03-03;Ate;Lima;;954519398;Funcionario publico;Banca Privada;9626.63;ACTIVO
+43866726;Pedro;Ramos;Castillo;1995-10-14;F;2010-02-23;Lince;Lima;pedro.ramos724@gmail.com;942445215;Jubilado;Banca Privada;;ACTIVO
+99218396;Claudia;Cruz;Castillo;1951-02-08;F;2010-02-20;San Isidro;Lima;claudia.cruz894@gmail.com;966657631;Profesional;Banca Privada;20965.36;ACTIVO
+89306310;Claudia;Gomez;Ortiz;1969-11-05;M;2010-01-08;Lince;Lima;claudia.gomez414@gmail.com;985207724;Jubilado;Banca Privada;5674.2;ACTIVO
+20465072;Alejandra;Castillo;Torres;;F;2010-01-05;Chorrillos;Lima;alejandra.castillo531@gmail.com;;Dependiente;Retail;6468.54;ACTIVO
+35805407;Juan;Rivera;Moreno;1994-08-12;M;2010-01-02;Piura;Piura;juan.rivera538@gmail.com;951629191;Profesional;Banca Privada;4144.03;INACTIVO
+39703899;Silvia;Morales;Moreno;1991-02-11;M;;La Molina;Lima;silvia.morales432@gmail.com;924358536;Funcionario publico;Retail;21342.68;ACTIVO
+90762844;Diego;Ortiz;Garcia;1998-01-16;M;;La Molina;Lima;diego.ortiz512@gmail.com;960913621;Dependiente;Pyme;16452.43;ACTIVO
+48149326;Diego;Silva;Chavez;1952-11-11;M;;San Borja;Lima;diego.silva425@gmail.com;;Ama de casa;Universitario;13777.75;ACTIVO
+39344758;Martin;Ramos;Diaz;1967-05-09;F;;Chorrillos;Lima;martin.ramos537@gmail.com;922542084;Dependiente;Pyme;8536.16;BLOQUEADO
+85988551;Lucia;Gomez;Garcia;1958-07-26;M;;San Isidro;Lima;lucia.gomez73@gmail.com;943049227;Dependiente;Pyme;4593.33;BLOQUEADO
+15375319;Sergio;Jimenez;Alvarez;1975-11-11;M;;San Borja;Lima;sergio.jimenez983@gmail.com;920080034;Estudiante;Universitario;12270.12;ACTIVO
+DNI-11357764;Luis;Gomez;Perez;1970-03-13;M;;Piura;Piura;luis.gomez336@gmail.com;995885403;Dependiente;Pyme;8273.22;ACTIVO
+68621772;Hugo;Ramos;Silva;1980-06-03;F;;Cusco;Cusco;hugo.ramos46@gmail.com;953776952;Dependiente;Banca Privada;10525.53;ACTIVO
+25719298;Lucia;Diaz;Martinez;1978-02-05;F;;Arequipa;Arequipa;lucia.diaz413@gmail.com;;Jubilado;Retail;21923.84;ACTIVO
+27324978;Martin;Moreno;Garcia;2000-03-06;M;;Los Olivos;Lima;martin.moreno466@gmail.com;944755296;Ama de casa;Universitario;13398.89;ACTIVO
+57402676;Silvia;Morales;Diaz;1950-02-13;M;;Ate;Lima;silvia.morales689@gmail.com;946351097;Estudiante;Universitario;23096.77;ACTIVO
+41374885;Silvia;Chavez;Ramos;1952-10-14;F;;Ate;Lima;silvia.chavez41@gmail.com;912852548;Estudiante;Preferente;13058.7;ACTIVO
+36322461;Sofia;Rojas;Silva;2002-07-18;M;;San Miguel;Lima;sofia.rojas947@gmail.com;945115046;Profesional;Universitario;5899.84;INACTIVO
+57470447;Sergio;Lopez;Rojas;1961-04-11;M;;La Molina;Lima;sergio.lopez389@gmail.com;932355822;Independiente;Preferente;1600.64;ACTIVO
+65497088;Victor;Rojas;Martinez;1995-07-16;M;;Cusco;Cusco;victor.rojas338@gmail.com;973811218;Estudiante;Banca Privada;9473.39;ACTIVO
+82111780;Diego;Ruiz;Alvarez;1971-12-28;M;;Trujillo;La Libertad;diego.ruiz925@gmail.com;996223301;Independiente;Universitario;22067.61;ACTIVO
+DNI-31412574;Sergio;Gonzalez;Diaz;;M;;Miraflores;Lima;sergio.gonzalez958@gmail.com;956128334;Jubilado;Banca Privada;21125.83;BLOQUEADO
+40095638;Martin;Vargas;Ruiz;1997-10-21;M;;Trujillo;La Libertad;martin.vargas262@gmail.com;980068509;Ama de casa;Banca Privada;6879.28;ACTIVO
+80861417;Natalia;Silva;Ortiz;1973-09-10;M;;San Borja;Lima;natalia.silva952@gmail.com;994705509;Empresario;Retail;2100.03;ACTIVO
+31082370;Victor;Castillo;Martinez;1957-08-12;M;;Los Olivos;Lima;victor.castillo623@gmail.com;942369680;Ama de casa;Banca Privada;16887.04;ACTIVO
+15490259;Maria;Castillo;Cruz;1951-05-08;F;;Callao;Callao;maria.castillo879@gmail.com;919691929;Ama de casa;Preferente;18108.07;ACTIVO
+56434682;Claudia;Torres;Alvarez;2000-09-13;F;;Cusco;Cusco;rosa.torres566@gmail.com;935944460;Funcionario publico;Banca Privada;11266.47;INACTIVO
+60366650;Juan;Gutierrez;Gutierrez;1964-02-18;F;;Lince;Lima;juan.gutierrez611@gmail.com;953877310;Dependiente;Retail;15208.89;ACTIVO
+53544457;Maria;Diaz;Vargas;1998-02-03;F;;Magdalena;Lima;maria.diaz445@gmail.com;980789469;Jubilado;Pyme;5371.45;ACTIVO
+57365502;Silvia;Morales;Ramos;1995-07-09;F;;San Borja;Lima;silvia.morales260@gmail.com;921932463;Empresario;Banca Privada;;ACTIVO
+13422350;Silvia;Rojas;Diaz;1995-03-21;M;;Independencia;Lima;silvia.rojas917@gmail.com;988900840;Dependiente;Preferente;15481.5;ACTIVO
+89995519;Carlos;Rivera;Gutierrez;;F;;Villa El Salvador;Lima;carlos.rivera488@gmail.com;;Ama de casa;Pyme;22675.71;ACTIVO
+67958666;Marta;Ramirez;Torres;1999-04-29;M;;San Miguel;Lima;marta.ramirez545@gmail.com;940394991;Independiente;Retail;4543.03;ACTIVO
+87286876;Lucia;Ruiz;Jimenez;1992-06-26;F;;Cusco;Cusco;lucia.ruiz633@gmail.com;961756177;Jubilado;Banca Privada;6296.62;ACTIVO
+47975438;Ricardo;Moreno;Cruz;1989-04-15;F;;Chorrillos;Lima;ricardo.moreno915@gmail.com;945474932;Independiente;Universitario;19632.85;ACTIVO
+48137041;Maria;Morales;Reyes;1983-10-05;M;;Callao;Callao;maria.morales604@gmail.com;957074105;Independiente;Preferente;19482.64;ACTIVO
+11272491;Fernando;Perez;Rojas;1975-12-08;F;;Trujillo;La Libertad;fernando.perez369@gmail.com;969913306;Empresario;Retail;;ACTIVO
+78774696;Elena;Diaz;Alvarez;1981-04-15;F;;Los Olivos;Lima;elena.diaz405@gmail.com;961798388;Independiente;Pyme;9523.36;INACTIVO
+80230512;Lucia;Rodriguez;Chavez;;F;;Callao;Callao;lucia.rodriguez31@gmail.com;932291289;Dependiente;Preferente;;ACTIVO
+DNI-59355471;Andres;Rivera;Castillo;1961-02-22;F;;Barranco;Lima;andres.rivera683@gmail.com;927400831;Estudiante;Banca Privada;10669.37;ACTIVO
+69971450;Martin;Castillo;Mendoza;1966-11-04;M;;Cusco;Cusco;martin.castillo173@gmail.com;920295316;Independiente;Retail;2104.15;ACTIVO
+26946379;Martin;Perez;Torres;1996-10-19;F;;Villa El Salvador;Lima;martin.perez629@gmail.com;926378895;Funcionario publico;Retail;3281.69;ACTIVO
+DNI-63133350;Patricia;Flores;Cruz;1988-07-17;M;;Barranco;Lima;patricia.flores528@gmail.com;984708142;Empresario;Pyme;24719.59;INACTIVO
+27306798;Ana;Lopez;Rivera;1980-06-09;M;;Piura;Piura;ana.lopez177@gmail.com;938147170;Empresario;Preferente;6304.64;ACTIVO
+73748502;Sergio;Martinez;Ramirez;;F;;Arequipa;Arequipa;sergio.martinez769@gmail.com;985960006;Ama de casa;Pyme;6635.3;ACTIVO
+59831909;Maria;Rodriguez;Moreno;1981-03-31;M;;Cusco;Cusco;;920279053;Funcionario publico;Banca Privada;16569.99;ACTIVO
+61744839;Pedro;Castillo;Rodriguez;1951-08-04;F;;Chorrillos;Lima;;969482101;Funcionario publico;Universitario;3408.09;ACTIVO
+78737818;Jorge;Lopez;Morales;1994-12-28;F;;San Borja;Lima;jorge.lopez664@gmail.com;985131777;Ama de casa;Banca Privada;3518.9;BLOQUEADO
+69470480;Roberto;Cruz;Chavez;1998-04-26;M;;Magdalena;Lima;roberto.cruz265@gmail.com;998636238;Funcionario publico;Pyme;7782.36;ACTIVO
+40126570;Martin;Torres;Chavez;;F;;Miraflores;Lima;martin.torres725@gmail.com;961080645;Ama de casa;Banca Privada;6961.78;ACTIVO
+71682995;Fernando;Reyes;Ruiz;1969-05-21;M;;San Miguel;Lima;fernando.reyes519@gmail.com;938788241;Empresario;Banca Privada;14927.17;INACTIVO
+49110946;Carmen;Herrera;Rodriguez;1991-07-18;M;;Barranco;Lima;carmen.herrera766@gmail.com;991106069;Dependiente;Pyme;22315.48;ACTIVO
+66107546;Ricardo;Cruz;Sanchez;1970-10-19;F;;San Miguel;Lima;ricardo.cruz795@gmail.com;928847630;Ama de casa;Preferente;23850.32;ACTIVO
+DNI-73017466;Miguel;Perez;Martinez;1984-05-25;M;;Lince;Lima;miguel.perez362@gmail.com;923651317;Jubilado;Banca Privada;9266.12;ACTIVO
+82885194;Silvia;Ruiz;Alvarez;;M;;Villa El Salvador;Lima;silvia.ruiz793@gmail.com;947090104;Jubilado;Retail;18723.07;INACTIVO
+39886857;Isabel;Flores;Castillo;1959-10-11;M;;Surco;Lima;isabel.flores123@gmail.com;949014429;Estudiante;Preferente;20824.39;ACTIVO
+42977275;Pedro;Garcia;Castillo;1998-03-26;M;;Cusco;Cusco;pedro.garcia889@gmail.com;947783208;Independiente;Preferente;7127.22;ACTIVO
+59137801;Marta;Lopez;Gomez;1995-09-27;F;;Villa El Salvador;Lima;;975840293;Jubilado;Banca Privada;19584.09;ACTIVO
+24315369;Rosa;Garcia;Sanchez;1971-09-07;M;;Surco;Lima;rosa.garcia318@gmail.com;933250927;Independiente;Preferente;4347.7;ACTIVO
+57822107;Ricardo;Silva;Ruiz;;M;;Cusco;Cusco;ricardo.silva741@gmail.com;952884945;Empresario;Retail;11328.42;BLOQUEADO
+23707748;Oscar;Gutierrez;Ortiz;1982-05-03;F;;San Miguel;Lima;oscar.gutierrez75@gmail.com;943337908;Profesional;Preferente;7670.65;ACTIVO
+76646808;Natalia;Rojas;Ruiz;;F;;Miraflores;Lima;;920761422;Profesional;Retail;14515.31;ACTIVO
+80646911;Victor;Garcia;Torres;1971-10-18;M;;Miraflores;Lima;victor.garcia34@gmail.com;922093163;Independiente;Retail;17103.03;ACTIVO
+78829609;Carlos;Rivera;Gutierrez;1984-07-01;F;;Independencia;Lima;carlos.rivera632@gmail.com;928956826;Independiente;Preferente;9148.67;ACTIVO
+82033942;Eduardo;Sanchez;Torres;1960-12-15;F;;Villa El Salvador;Lima;eduardo.sanchez401@gmail.com;931110144;Estudiante;Pyme;11927.97;ACTIVO
+83930867;Sergio;Ramirez;Lopez;1991-01-01;M;;San Borja;Lima;sergio.ramirez147@gmail.com;929436873;Jubilado;Preferente;9205.92;ACTIVO
+80684084;Fernando;Silva;Ortiz;;F;;Arequipa;Arequipa;fernando.silva105@gmail.com;929593715;Jubilado;Pyme;9617.49;ACTIVO
+25954928;Elena;Torres;Lopez;;F;;Piura;Piura;elena.torres961@gmail.com;997471374;Estudiante;Banca Privada;23399.01;ACTIVO
+60521703;Natalia;Vargas;Lopez;;M;;Barranco;Lima;natalia.vargas300@gmail.com;918060712;;Banca Privada;14960.48;INACTIVO
+26171462;Sofia;Reyes;Ortiz;1965-03-10;M;;San Miguel;Lima;sofia.reyes317@gmail.com;915518828;Jubilado;Universitario;3638.4;ACTIVO
+92137363;Diego;Ortiz;Ruiz;1980-10-31;F;;San Isidro;Lima;diego.ortiz492@gmail.com;990504134;Profesional;Preferente;6604.84;ACTIVO
+63607919;Andres;Cruz;Moreno;1997-12-10;M;;Villa El Salvador;Lima;andres.cruz409@gmail.com;969589152;Dependiente;Preferente;23137.48;ACTIVO
+21948668;Paola;Gonzalez;Ortiz;1974-12-16;F;;Surco;Lima;paola.gonzalez589@gmail.com;;Ama de casa;Universitario;23054.32;ACTIVO
+86956822;Paola;Gutierrez;Torres;1993-02-27;M;;La Molina;Lima;paola.gutierrez664@gmail.com;913050069;Profesional;Retail;6725.74;ACTIVO
